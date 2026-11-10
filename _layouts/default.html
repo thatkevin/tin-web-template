@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.data.settings.name }}</title>
+  <title>{% if page.title %}{{ page.title }}{% unless page.title contains site.data.settings.name %} — {{ site.data.settings.name }}{% endunless %}{% else %}{{ site.data.settings.name }}{% endif %}</title>
 
   {% comment %} #834: one concise, plain-text description for meta + OG + Twitter — prefers page.meta_description (set per page type in LiquidRenderer), then a stripped page.description, then a site default. {% endcomment %}
   {% capture meta_desc_src %}{% if page.meta_description %}{{ page.meta_description }}{% elsif page.description %}{{ page.description }}{% else %}{{ site.data.settings.name }} — live music and arts in Coventry.{% endif %}{% endcapture %}
@@ -93,6 +93,7 @@
   {% if site.data.settings.analytics_snippet %}{{ site.data.settings.analytics_snippet }}{% endif %}
 </head>
 <body class="bg-zinc-950 text-white font-sans antialiased">
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-white focus:text-black focus:rounded">Skip to content</a>
 
 <!-- Network bar (thin, non-sticky): quick links across The Tin's projects.
      Uses the config-driven network nav when present (#965); falls back to the
@@ -401,7 +402,9 @@
 <!-- =====================================================================
      PAGE CONTENT
      ===================================================================== -->
+<main id="main">
 {{ content }}
+</main>
 
 
 <!-- =====================================================================
