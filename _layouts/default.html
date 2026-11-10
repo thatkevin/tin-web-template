@@ -96,7 +96,10 @@
 
 <!-- Network bar (thin, non-sticky): quick links across The Tin's projects.
      Uses the config-driven network nav when present (#965); falls back to the
-     projects until that ships. The main nav below is unchanged. -->
+     projects until that ships. The main nav below is unchanged.
+     #1030: cross-project strip only on the project sub-sites (Deliaphonic etc.),
+     not the main Tin site, which already surfaces projects in its mega-menu. -->
+{% if site.data.settings.is_project_site %}
 <div class="bg-black border-b border-zinc-900">
   <div class="max-w-screen-xl mx-auto px-4 sm:px-6 flex items-center h-9 gap-3">
     <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-600 flex-shrink-0">Our projects</span>
@@ -114,6 +117,7 @@
     </nav>
   </div>
 </div>
+{% endif %}
 
 <!-- =====================================================================
      HEADER
