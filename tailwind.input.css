@@ -1,0 +1,19 @@
+/* Tailwind source for this site's built stylesheet (#1040 — replaces the dev
+   Play CDN). Rebuild + re-inline with bin/build-css. It scans the repo's HTML,
+   so a class used ONLY in CMS-authored content (not in the templates) must be
+   added to the @source inline(...) safelist below. */
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", "sans-serif";
+  --color-tin-red: #d85b61;
+  --color-tin-yellow: #edc656;
+  --color-tin-teal: #0b8793;
+  --color-delia-cyan: #00d4e8;
+  --color-delia-red: #e8002a;
+  --color-boudica: #c9a84c;
+  --color-los: #f97316;
+}
+
+@source "./**/*.html";
+@source inline("{hover:,focus:,}{text,bg,border}-{tin-red,tin-yellow,tin-teal,delia-cyan,delia-red,boudica,los}");
