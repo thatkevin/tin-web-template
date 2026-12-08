@@ -1,0 +1,57 @@
+name: The Tin
+description: The Tin Music and Arts (Coventry) — the venue-owned GigKit site template.
+accent_color: "#d8484f"
+
+# Editable-content manifest (GigKit #1090 / on-site edit mode #1183). Each key
+# matches an {% editable %} tag in the templates; GigKit's Customise panel and
+# on-site edit mode use these labels/types. Snippet-scope text is editable in
+# place; records (events, news) deep-link to their admin pages.
+content:
+  - key: tin_home_hero_empty_title
+    label: "Homepage hero title (when no events)"
+    type: text
+    scope: snippet
+  - key: tin_home_hero_empty_subtitle
+    label: "Homepage hero subtitle (when no events)"
+    type: text
+    scope: snippet
+  - key: tin_home_no_events
+    label: "“No events” message"
+    type: text
+    scope: snippet
+  - key: tin_home_support_blurb
+    label: "Homepage “Support Us” blurb"
+    type: richtext
+    scope: snippet
+  - key: tin_about_who_we_are
+    label: "About: who we are"
+    type: richtext
+    scope: snippet
+  - key: tin_about_our_venue
+    label: "About: our venue"
+    type: richtext
+    scope: snippet
+  - key: tin_about_accessibility
+    label: "About: accessibility"
+    type: richtext
+    scope: snippet
+  - key: tin_space_hire
+    label: "Spaces: event hire"
+    type: richtext
+    scope: snippet
+  - key: tin_space_rehearsal
+    label: "Spaces: rehearsal rooms"
+    type: richtext
+    scope: snippet
+  - key: tin_space_contact
+    label: "Spaces: contact prompt"
+    type: richtext
+    scope: snippet
+  - key: tin_newsletter_heading
+    label: "Newsletter heading"
+    type: text
+    scope: snippet
+  - key: tin_newsletter_blurb
+    label: "Newsletter blurb"
+    type: text
+    scope: snippet
