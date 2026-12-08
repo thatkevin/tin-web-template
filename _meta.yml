@@ -1,57 +1,208 @@
 name: The Tin
 description: The Tin Music and Arts (Coventry) — the venue-owned GigKit site template.
 accent_color: "#d8484f"
-
 # Editable-content manifest (GigKit #1090 / on-site edit mode #1183). Each key
 # matches an {% editable %} tag in the templates; GigKit's Customise panel and
 # on-site edit mode use these labels/types. Snippet-scope text is editable in
 # place; records (events, news) deep-link to their admin pages.
 content:
-  - key: tin_home_hero_empty_title
-    label: "Homepage hero title (when no events)"
-    type: text
-    scope: snippet
-  - key: tin_home_hero_empty_subtitle
-    label: "Homepage hero subtitle (when no events)"
-    type: text
-    scope: snippet
-  - key: tin_home_no_events
-    label: "“No events” message"
-    type: text
-    scope: snippet
-  - key: tin_home_support_blurb
-    label: "Homepage “Support Us” blurb"
-    type: richtext
-    scope: snippet
-  - key: tin_about_who_we_are
-    label: "About: who we are"
-    type: richtext
-    scope: snippet
-  - key: tin_about_our_venue
-    label: "About: our venue"
-    type: richtext
-    scope: snippet
-  - key: tin_about_accessibility
-    label: "About: accessibility"
-    type: richtext
-    scope: snippet
-  - key: tin_space_hire
-    label: "Spaces: event hire"
-    type: richtext
-    scope: snippet
-  - key: tin_space_rehearsal
-    label: "Spaces: rehearsal rooms"
-    type: richtext
-    scope: snippet
-  - key: tin_space_contact
-    label: "Spaces: contact prompt"
-    type: richtext
-    scope: snippet
-  - key: tin_newsletter_heading
-    label: "Newsletter heading"
-    type: text
-    scope: snippet
-  - key: tin_newsletter_blurb
-    label: "Newsletter blurb"
-    type: text
-    scope: snippet
+- key: tin_home_hero_empty_title
+  label: Homepage hero title (when no events)
+  type: text
+  scope: snippet
+- key: tin_home_hero_empty_subtitle
+  label: Homepage hero subtitle (when no events)
+  type: text
+  scope: snippet
+- key: tin_home_no_events
+  label: "“No events” message"
+  type: text
+  scope: snippet
+- key: tin_home_support_blurb
+  label: Homepage “Support Us” blurb
+  type: richtext
+  scope: snippet
+- key: tin_about_who_we_are
+  label: 'About: who we are'
+  type: richtext
+  scope: snippet
+- key: tin_about_our_venue
+  label: 'About: our venue'
+  type: richtext
+  scope: snippet
+- key: tin_about_accessibility
+  label: 'About: accessibility'
+  type: richtext
+  scope: snippet
+- key: tin_space_hire
+  label: 'Spaces: event hire'
+  type: richtext
+  scope: snippet
+- key: tin_space_rehearsal
+  label: 'Spaces: rehearsal rooms'
+  type: richtext
+  scope: snippet
+- key: tin_space_contact
+  label: 'Spaces: contact prompt'
+  type: richtext
+  scope: snippet
+- key: tin_newsletter_heading
+  label: Newsletter heading
+  type: text
+  scope: snippet
+- key: tin_newsletter_blurb
+  label: Newsletter blurb
+  type: richtext
+  scope: snippet
+- key: tin_about_charity
+  label: 'About: charity & impact'
+  type: richtext
+  scope: snippet
+- key: tin_support_intro
+  label: 'Support: intro'
+  type: richtext
+  scope: snippet
+- key: tin_support_where_goes
+  label: 'Support: where your support goes'
+  type: richtext
+  scope: snippet
+- key: tin_support_donate
+  label: 'Support: donate'
+  type: richtext
+  scope: snippet
+- key: tin_support_volunteer
+  label: 'Support: volunteer'
+  type: richtext
+  scope: snippet
+- key: tin_support_sponsor
+  label: 'Support: sponsor'
+  type: richtext
+  scope: snippet
+- key: tin_support_spread
+  label: 'Support: spread the word'
+  type: richtext
+  scope: snippet
+- key: tin_find_us_foot
+  label: 'Find us: on foot'
+  type: richtext
+  scope: snippet
+- key: tin_find_us_bus
+  label: 'Find us: by bus'
+  type: richtext
+  scope: snippet
+- key: tin_find_us_train
+  label: 'Find us: by train'
+  type: richtext
+  scope: snippet
+- key: tin_find_us_parking
+  label: 'Find us: parking'
+  type: richtext
+  scope: snippet
+- key: tin_community_space_intro
+  label: 'Community space: intro'
+  type: richtext
+  scope: snippet
+- key: tin_community_space_uses
+  label: 'Community space: uses'
+  type: richtext
+  scope: snippet
+- key: tin_community_space_details
+  label: 'Community space: details'
+  type: richtext
+  scope: snippet
+- key: tin_volunteer_intro
+  label: 'Volunteer: intro'
+  type: richtext
+  scope: snippet
+- key: tin_volunteer_detail
+  label: 'Volunteer: detail'
+  type: richtext
+  scope: snippet
+- key: tin_volunteer_ways
+  label: 'Volunteer: ways to help'
+  type: richtext
+  scope: snippet
+- key: tin_sponsor_intro
+  label: 'Sponsor: intro'
+  type: richtext
+  scope: snippet
+- key: tin_sponsor_detail
+  label: 'Sponsor: detail'
+  type: richtext
+  scope: snippet
+- key: tin_sponsor_ways
+  label: 'Sponsor: ways to partner'
+  type: richtext
+  scope: snippet
+- key: tin_accessibility_intro
+  label: 'Accessibility: intro'
+  type: richtext
+  scope: snippet
+- key: tin_accessibility_at_venue
+  label: 'Accessibility: at the venue'
+  type: richtext
+  scope: snippet
+- key: tin_newsletter_page_intro
+  label: Newsletter page intro
+  type: richtext
+  scope: snippet
+- key: tin_privacy_last_updated
+  label: 'Privacy: last-updated date'
+  type: text
+  scope: snippet
+- key: boudica_hero_intro
+  label: 'Boudica: hero intro'
+  type: richtext
+  scope: snippet
+- key: boudica_about_heading
+  label: 'Boudica: about heading'
+  type: text
+  scope: snippet
+- key: boudica_about_p1
+  label: 'Boudica: about paragraph 1'
+  type: richtext
+  scope: snippet
+- key: boudica_about_p2
+  label: 'Boudica: about paragraph 2'
+  type: richtext
+  scope: snippet
+- key: boudica_about_p3
+  label: 'Boudica: about paragraph 3'
+  type: richtext
+  scope: snippet
+- key: boudica_support_heading
+  label: 'Boudica: support heading'
+  type: text
+  scope: snippet
+- key: boudica_support_body
+  label: 'Boudica: support body'
+  type: richtext
+  scope: snippet
+- key: delia_hero_intro
+  label: 'Deliaphonic: hero intro'
+  type: richtext
+  scope: snippet
+- key: delia_about_heading
+  label: 'Deliaphonic: about heading'
+  type: text
+  scope: snippet
+- key: delia_about_p1
+  label: 'Deliaphonic: about paragraph 1'
+  type: richtext
+  scope: snippet
+- key: delia_about_p2
+  label: 'Deliaphonic: about paragraph 2'
+  type: richtext
+  scope: snippet
+- key: delia_about_p3
+  label: 'Deliaphonic: about paragraph 3'
+  type: richtext
+  scope: snippet
+- key: delia_support_heading
+  label: 'Deliaphonic: support heading'
+  type: text
+  scope: snippet
+- key: delia_support_body
+  label: 'Deliaphonic: support body'
+  type: richtext
+  scope: snippet

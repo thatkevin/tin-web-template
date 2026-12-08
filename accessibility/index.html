@@ -9,13 +9,13 @@ description: Accessibility information for The Tin, Coventry - access, facilitie
   <h1 class="text-4xl font-black tracking-tight mb-6">Accessibility</h1>
 
   <p class="text-zinc-300 text-base leading-relaxed mb-8">
-    {% if site.data.snippets.tin_accessibility_intro.body %}{{ site.data.snippets.tin_accessibility_intro.body }}{% else %}We want everyone to enjoy The Tin. The venue is on one level and fully wheelchair accessible.
+    {% editable "tin_accessibility_intro" %}{% if site.data.snippets.tin_accessibility_intro.body %}{{ site.data.snippets.tin_accessibility_intro.body }}{% else %}We want everyone to enjoy The Tin. The venue is on one level and fully wheelchair accessible.
     If you have specific access requirements, please get in touch before your visit and we'll do
-    everything we can to help.{% endif %}
+    everything we can to help.{% endif %}{% endeditable %}
   </p>
 
   <h2 class="text-xl font-black mb-3">At the venue</h2>
-  {% if site.data.snippets.tin_accessibility_at_venue.body %}
+  {% editable "tin_accessibility_at_venue" %}{% if site.data.snippets.tin_accessibility_at_venue.body %}
   <div class="prose prose-invert prose-sm max-w-none text-zinc-400 mb-8 [&_ul]:list-disc [&_ul]:list-inside">{{ site.data.snippets.tin_accessibility_at_venue.html }}</div>
   {% else %}
   <ul class="list-disc list-inside text-sm text-zinc-400 leading-relaxed space-y-1.5 mb-8">
@@ -24,7 +24,7 @@ description: Accessibility information for The Tin, Coventry - access, facilitie
     <li>Companion tickets available &mdash; contact us to arrange</li>
     <li>Relaxed, well-lit bar and seating areas away from the stage</li>
   </ul>
-  {% endif %}
+  {% endif %}{% endeditable %}
 
   {% comment %} #634: access features driven by the Settings accessibility toggles {% endcomment %}
   {% assign a11y = site.data.settings.accessibility %}

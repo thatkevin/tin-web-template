@@ -7,7 +7,7 @@ permalink: /newsletter/
   <p class="text-xs tracking-widest uppercase text-tin-yellow mb-2">Stay up to date</p>
   <h1 class="text-4xl font-black tracking-tight mb-4">Stay in the Loop</h1>
   <p class="text-zinc-400 text-sm leading-relaxed mb-8">
-    {% if site.data.snippets.tin_newsletter_page_intro.body %}{{ site.data.snippets.tin_newsletter_page_intro.body }}{% else %}Gig announcements, project news, and the odd bit of Coventry culture - straight to your inbox. No spam, no third parties. Unsubscribe any time.{% endif %}
+    {% editable "tin_newsletter_page_intro" %}{% if site.data.snippets.tin_newsletter_page_intro.body %}{{ site.data.snippets.tin_newsletter_page_intro.body }}{% else %}Gig announcements, project news, and the odd bit of Coventry culture - straight to your inbox. No spam, no third parties. Unsubscribe any time.{% endif %}{% endeditable %}
   </p>
 
   <form id="newsletter-page-form" action="/api/forms/newsletter" method="post" class="space-y-4">
@@ -34,13 +34,13 @@ permalink: /newsletter/
     </div>
     <div class="flex flex-col divide-y divide-zinc-900">
       {% for item in site.data.news_items limit: 4 %}
-      <a href="/news/{{ item.slug }}/" class="group py-4 flex items-start justify-between gap-4">
+      {% editable_record "news" item.id %}<a href="/news/{{ item.slug }}/" class="group py-4 flex items-start justify-between gap-4">
         <div class="min-w-0">
           {% if item.category %}<p class="text-[10px] tracking-widest uppercase text-zinc-500 mb-1">{{ item.category }}</p>{% endif %}
           <h2 class="text-sm font-bold text-zinc-200 group-hover:text-tin-yellow transition-colors leading-snug">{{ item.title }}</h2>
         </div>
         {% if item.published_at %}<p class="text-xs text-zinc-600 flex-shrink-0 pt-0.5">{{ item.published_at | date: "%-d %b %Y" }}</p>{% endif %}
-      </a>
+      </a>{% endeditable_record %}
       {% endfor %}
     </div>
   </div>

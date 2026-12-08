@@ -10,8 +10,8 @@ description: The Tin Music and Arts is a registered charity (No. 1152636) — a 
   <div class="max-w-3xl mb-14">
     <p class="text-xs tracking-widest uppercase text-tin-red mb-2">Registered Charity No. {{ site.data.settings.charity_number | default: "1152636" }}</p>
     <h1 class="text-4xl sm:text-5xl font-black tracking-tight mb-6">Charity &amp; Impact</h1>
-    <p class="text-zinc-300 text-base leading-relaxed mb-4">{% if site.data.snippets.tin_about_who_we_are %}{{ site.data.snippets.tin_about_who_we_are.body }}{% else %}The Tin is a registered charity running a grassroots music venue and arts organisation at the Canal Basin in Coventry. We exist to support local artists, nurture new talent, and make culture accessible to everyone.{% endif %}</p>
-    <p class="text-zinc-400 text-sm leading-relaxed">{% if site.data.snippets.tin_about_charity %}{{ site.data.snippets.tin_about_charity.body }}{% else %}Every ticket sold and every donation received helps us keep the lights on, the music playing, and our community projects running — from Deliaphonic and Boudica Festival to Live on Stage.{% endif %}</p>
+    <p class="text-zinc-300 text-base leading-relaxed mb-4">{% editable "tin_about_who_we_are" %}{% if site.data.snippets.tin_about_who_we_are %}{{ site.data.snippets.tin_about_who_we_are.body }}{% else %}The Tin is a registered charity running a grassroots music venue and arts organisation at the Canal Basin in Coventry. We exist to support local artists, nurture new talent, and make culture accessible to everyone.{% endif %}{% endeditable %}</p>
+    <p class="text-zinc-400 text-sm leading-relaxed">{% editable "tin_about_charity" %}{% if site.data.snippets.tin_about_charity %}{{ site.data.snippets.tin_about_charity.body }}{% else %}Every ticket sold and every donation received helps us keep the lights on, the music playing, and our community projects running — from Deliaphonic and Boudica Festival to Live on Stage.{% endif %}{% endeditable %}</p>
   </div>
 
   {% comment %} #632: numeric impact stats, editable in Settings → Impact stats.
