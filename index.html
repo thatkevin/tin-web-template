@@ -59,8 +59,8 @@ title: The Tin Music and Arts - Coventry
     <div class="hero-slide active" style="background-color:#18181b;">
       <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/10"></div>
       <div class="absolute bottom-10 left-6 sm:left-12 max-w-xl z-10">
-        <h2 class="text-4xl sm:text-5xl font-black tracking-tight leading-none mb-3">{% if site.data.snippets.tin_home_hero_empty_title.body %}{{ site.data.snippets.tin_home_hero_empty_title.body }}{% else %}Live Music in Coventry{% endif %}</h2>
-        <p class="text-sm text-zinc-400 italic mb-5">{% if site.data.snippets.tin_home_hero_empty_subtitle.body %}{{ site.data.snippets.tin_home_hero_empty_subtitle.body }}{% else %}Coal Vaults, Canal Basin - events coming soon.{% endif %}</p>
+        <h2 class="text-4xl sm:text-5xl font-black tracking-tight leading-none mb-3">{% editable "tin_home_hero_empty_title" %}{% if site.data.snippets.tin_home_hero_empty_title.body %}{{ site.data.snippets.tin_home_hero_empty_title.body }}{% else %}Live Music in Coventry{% endif %}{% endeditable %}</h2>
+        <p class="text-sm text-zinc-400 italic mb-5">{% editable "tin_home_hero_empty_subtitle" %}{% if site.data.snippets.tin_home_hero_empty_subtitle.body %}{{ site.data.snippets.tin_home_hero_empty_subtitle.body }}{% else %}Coal Vaults, Canal Basin - events coming soon.{% endif %}{% endeditable %}</p>
         <a href="/events/" class="inline-block bg-white text-black text-sm font-bold px-6 py-2.5 rounded hover:bg-zinc-200 transition-colors">See all events</a>
       </div>
     </div>
@@ -96,7 +96,7 @@ title: The Tin Music and Arts - Coventry
 
       {% if whats_on.size > 0 %}
         {% for event in whats_on %}
-        <a href="/events/{{ event.slug }}/" class="group bg-zinc-950 hover:bg-zinc-900 transition-colors flex flex-col">
+        {% editable_record "event" event.id %}<a href="/events/{{ event.slug }}/" class="group bg-zinc-950 hover:bg-zinc-900 transition-colors flex flex-col">
           <div class="aspect-[4/3] overflow-hidden">
             {% if event.image %}
             <img src="{{ event.image.card }}" alt="{{ event.name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 grayscale-[20%]" />
@@ -115,11 +115,11 @@ title: The Tin Music and Arts - Coventry
               {% if event.free_entry %}Free entry{% elsif event.ticket_url %}Tickets available{% else %}See event for details{% endif %}
             </p>
           </div>
-        </a>
+        </a>{% endeditable_record %}
         {% endfor %}
       {% else %}
         <div class="col-span-3 bg-zinc-900 p-10 text-center">
-          <p class="text-zinc-500 text-sm">No upcoming events at the moment - check back soon.</p>
+          <p class="text-zinc-500 text-sm">{% editable "tin_home_no_events" %}{{ site.data.snippets.tin_home_no_events.body | default: "No upcoming events at the moment - check back soon." }}{% endeditable %}</p>
         </div>
       {% endif %}
 
@@ -151,7 +151,7 @@ title: The Tin Music and Arts - Coventry
 
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
       {% for item in site.data.news_items limit: 3 %}
-      <article class="bg-white flex flex-col border border-zinc-200">
+      {% editable_record "news" item.id %}<article class="bg-white flex flex-col border border-zinc-200">
         {% if item.cover_image %}
         <a href="/news/{{ item.slug }}/" class="block overflow-hidden">
           <img src="{{ item.cover_image.medium }}" alt="{{ item.title }}"
@@ -173,7 +173,7 @@ title: The Tin Music and Arts - Coventry
             Find out more
           </a>
         </div>
-      </article>
+      </article>{% endeditable_record %}
       {% endfor %}
     </div>
 
@@ -220,7 +220,7 @@ title: The Tin Music and Arts - Coventry
         </div>
         <div>
           <h3 class="text-lg font-black mb-2">Support Us</h3>
-          <p class="text-sm text-white/80 leading-relaxed">{% if site.data.snippets.tin_home_support_blurb.body %}{{ site.data.snippets.tin_home_support_blurb.body }}{% else %}We're a registered charity. Every donation helps us fund free and affordable events, our projects, and the next generation of Coventry artists.{% endif %}</p>
+          <p class="text-sm text-white/80 leading-relaxed">{% editable "tin_home_support_blurb" %}{% if site.data.snippets.tin_home_support_blurb.body %}{{ site.data.snippets.tin_home_support_blurb.body }}{% else %}We're a registered charity. Every donation helps us fund free and affordable events, our projects, and the next generation of Coventry artists.{% endif %}{% endeditable %}</p>
         </div>
         <span class="mt-auto text-xs font-bold text-white group-hover:underline">Donate &amp; support us</span>
       </a>

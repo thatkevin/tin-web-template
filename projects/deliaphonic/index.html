@@ -27,7 +27,7 @@ extra_head: '<style>.delia-glow { text-shadow: 0 0 20px rgba(0,212,232,.6), 0 0 
       <span class="text-delia-cyan">Delia</span><span class="text-delia-red">phonic</span>
     </h1>
     <p class="text-xl text-zinc-300 max-w-2xl leading-relaxed mb-8">
-      {% if site.data.snippets.delia_hero_intro %}{{ site.data.snippets.delia_hero_intro.body }}{% elsif programme and programme.description %}{{ programme.description }}{% else %}A celebration of the life and work of electronic music pioneer Delia Derbyshire - born in Coventry in 1937 - in her home city.{% endif %}
+      {% editable "delia_hero_intro" %}{% if site.data.snippets.delia_hero_intro %}{{ site.data.snippets.delia_hero_intro.body }}{% elsif programme and programme.description %}{{ programme.description }}{% else %}A celebration of the life and work of electronic music pioneer Delia Derbyshire - born in Coventry in 1937 - in her home city.{% endif %}{% endeditable %}
     </p>
     <div class="flex flex-wrap gap-3">
       <a href="#programme" class="bg-delia-cyan text-black text-sm font-black px-6 py-3 rounded hover:bg-[#00b8cc] transition-colors">See the programme</a>
@@ -43,10 +43,10 @@ extra_head: '<style>.delia-glow { text-shadow: 0 0 20px rgba(0,212,232,.6), 0 0 
   <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
     <div>
       <p class="text-xs tracking-widest uppercase text-delia-cyan mb-4">The story</p>
-      <h2 class="text-3xl font-black tracking-tight mb-6">{% if site.data.snippets.delia_about_heading %}{{ site.data.snippets.delia_about_heading.body }}{% else %}Who was Delia Derbyshire?{% endif %}</h2>
-      <p class="text-sm text-zinc-400 leading-relaxed mb-4">{% if site.data.snippets.delia_about_p1 %}{{ site.data.snippets.delia_about_p1.body }}{% else %}Delia Derbyshire was born in Coventry in 1937. A pioneering electronic composer, her work at the BBC Radiophonic Workshop shaped the sound of a generation - including the original Doctor Who theme. She was decades ahead of her time.{% endif %}</p>
-      <p class="text-sm text-zinc-400 leading-relaxed mb-4">{% if site.data.snippets.delia_about_p2 %}{{ site.data.snippets.delia_about_p2.body }}{% else %}Deliaphonic brings her spirit back home to Coventry through live performances, immersive installations, film screenings, and Delia Derbyshire Day - an annual celebration of her life and music.{% endif %}</p>
-      <p class="text-sm text-zinc-400 leading-relaxed">{% if site.data.snippets.delia_about_p3 %}{{ site.data.snippets.delia_about_p3.body }}{% else %}Run by The Tin as part of our charitable mission to connect Coventry with its creative heritage - and to inspire the next generation of musicians to take risks.{% endif %}</p>
+      <h2 class="text-3xl font-black tracking-tight mb-6">{% editable "delia_about_heading" %}{% if site.data.snippets.delia_about_heading %}{{ site.data.snippets.delia_about_heading.body }}{% else %}Who was Delia Derbyshire?{% endif %}{% endeditable %}</h2>
+      <p class="text-sm text-zinc-400 leading-relaxed mb-4">{% editable "delia_about_p1" %}{% if site.data.snippets.delia_about_p1 %}{{ site.data.snippets.delia_about_p1.body }}{% else %}Delia Derbyshire was born in Coventry in 1937. A pioneering electronic composer, her work at the BBC Radiophonic Workshop shaped the sound of a generation - including the original Doctor Who theme. She was decades ahead of her time.{% endif %}{% endeditable %}</p>
+      <p class="text-sm text-zinc-400 leading-relaxed mb-4">{% editable "delia_about_p2" %}{% if site.data.snippets.delia_about_p2 %}{{ site.data.snippets.delia_about_p2.body }}{% else %}Deliaphonic brings her spirit back home to Coventry through live performances, immersive installations, film screenings, and Delia Derbyshire Day - an annual celebration of her life and music.{% endif %}{% endeditable %}</p>
+      <p class="text-sm text-zinc-400 leading-relaxed">{% editable "delia_about_p3" %}{% if site.data.snippets.delia_about_p3 %}{{ site.data.snippets.delia_about_p3.body }}{% else %}Run by The Tin as part of our charitable mission to connect Coventry with its creative heritage - and to inspire the next generation of musicians to take risks.{% endif %}{% endeditable %}</p>
     </div>
     <div class="flex items-center justify-center">
       <svg viewBox="0 0 300 180" class="w-full max-w-sm" aria-label="Deliaphonic logo">
@@ -105,8 +105,8 @@ extra_head: '<style>.delia-glow { text-shadow: 0 0 20px rgba(0,212,232,.6), 0 0 
   <div class="max-w-screen-xl mx-auto flex flex-col md:flex-row gap-8 items-center">
     <div class="flex-1">
       <p class="text-xs tracking-widest uppercase text-tin-yellow mb-2">This is The Tin's work</p>
-      <h2 class="text-2xl font-black tracking-tight mb-3">{% if site.data.snippets.delia_support_heading %}{{ site.data.snippets.delia_support_heading.body }}{% else %}Deliaphonic is only possible because of your support{% endif %}</h2>
-      <p class="text-sm text-zinc-400 leading-relaxed max-w-xl">{% if site.data.snippets.delia_support_body %}{{ site.data.snippets.delia_support_body.body }}{% else %}As a registered charity, The Tin relies on donations, grants, and fundraising to run projects like Deliaphonic. If you believe in bringing Coventry's creative heritage to life, please consider supporting us.{% endif %}</p>
+      <h2 class="text-2xl font-black tracking-tight mb-3">{% editable "delia_support_heading" %}{% if site.data.snippets.delia_support_heading %}{{ site.data.snippets.delia_support_heading.body }}{% else %}Deliaphonic is only possible because of your support{% endif %}{% endeditable %}</h2>
+      <p class="text-sm text-zinc-400 leading-relaxed max-w-xl">{% editable "delia_support_body" %}{% if site.data.snippets.delia_support_body %}{{ site.data.snippets.delia_support_body.body }}{% else %}As a registered charity, The Tin relies on donations, grants, and fundraising to run projects like Deliaphonic. If you believe in bringing Coventry's creative heritage to life, please consider supporting us.{% endif %}{% endeditable %}</p>
     </div>
     <div class="flex flex-col gap-3 flex-shrink-0">
       <a href="/#support" class="bg-tin-red text-white text-sm font-black px-8 py-3 rounded hover:bg-[#c0474d] transition-colors text-center">Donate to The Tin</a>

@@ -9,17 +9,17 @@ description: Volunteer with The Tin - a grassroots music and arts charity in Cov
   <h1 class="text-4xl font-black tracking-tight mb-6">Volunteer</h1>
 
   <p class="text-zinc-300 text-base leading-relaxed mb-6">
-    {% if site.data.snippets.tin_volunteer_intro.body %}{{ site.data.snippets.tin_volunteer_intro.body }}{% else %}The Tin runs on the energy of its people. As a registered charity, we rely on volunteers to
-    help us put on gigs, run projects, and keep grassroots music alive in Coventry.{% endif %}
+    {% editable "tin_volunteer_intro" %}{% if site.data.snippets.tin_volunteer_intro.body %}{{ site.data.snippets.tin_volunteer_intro.body }}{% else %}The Tin runs on the energy of its people. As a registered charity, we rely on volunteers to
+    help us put on gigs, run projects, and keep grassroots music alive in Coventry.{% endif %}{% endeditable %}
   </p>
   <p class="text-zinc-400 text-sm leading-relaxed mb-8">
-    {% if site.data.snippets.tin_volunteer_detail.body %}{{ site.data.snippets.tin_volunteer_detail.body }}{% else %}Give your time instead of (or as well as) money. We always need bar staff, door staff, and
+    {% editable "tin_volunteer_detail" %}{% if site.data.snippets.tin_volunteer_detail.body %}{{ site.data.snippets.tin_volunteer_detail.body }}{% else %}Give your time instead of (or as well as) money. We always need bar staff, door staff, and
     people to help us run events and community projects. Whether you can spare a single night or a
-    regular slot, there's a place for you here.{% endif %}
+    regular slot, there's a place for you here.{% endif %}{% endeditable %}
   </p>
 
   <h2 class="text-xl font-black mb-3">Ways to help</h2>
-  {% if site.data.snippets.tin_volunteer_ways.body %}
+  {% editable "tin_volunteer_ways" %}{% if site.data.snippets.tin_volunteer_ways.body %}
   <div class="prose prose-invert prose-sm max-w-none text-zinc-400 mb-10 [&_ul]:list-disc [&_ul]:list-inside">{{ site.data.snippets.tin_volunteer_ways.html }}</div>
   {% else %}
   <ul class="list-disc list-inside text-sm text-zinc-400 leading-relaxed space-y-1.5 mb-10">
@@ -28,7 +28,7 @@ description: Volunteer with The Tin - a grassroots music and arts charity in Cov
     <li>Setting up and supporting live events and workshops</li>
     <li>Helping with our projects &mdash; Live on Stage, Deliaphonic, and Boudica Festival</li>
   </ul>
-  {% endif %}
+  {% endif %}{% endeditable %}
 
   <div class="flex gap-3 flex-wrap">
     <a href="/contact/" class="inline-block bg-tin-red text-white text-sm font-black px-6 py-3 rounded hover:bg-[#c0474d] transition-colors">Register your interest</a>

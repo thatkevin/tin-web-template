@@ -8,21 +8,21 @@ permalink: /community-space/
   <h1 class="text-4xl font-black tracking-tight mb-6">Community Space Hire</h1>
 
   <div class="text-zinc-300 leading-relaxed space-y-4">
-    {% if site.data.snippets.tin_community_space_intro.body %}
+    {% editable "tin_community_space_intro" %}{% if site.data.snippets.tin_community_space_intro.body %}
       {{ site.data.snippets.tin_community_space_intro.body }}
     {% else %}
     <p>The Tin's community space is a flexible, affordable room for groups, workshops, classes, meetings and small events — part of our work as a grassroots music and arts charity. Because we're a charity, not a property developer, we keep our rates low to keep creativity and community open to everyone.</p>
-    {% endif %}
+    {% endif %}{% endeditable %}
   </div>
 
   <div class="mt-10 pt-8 border-t border-zinc-800">
     <h2 class="text-sm font-semibold uppercase tracking-wider text-zinc-500 mb-3">Good for</h2>
-    <p class="text-zinc-300 leading-relaxed">{% if site.data.snippets.tin_community_space_uses.body %}{{ site.data.snippets.tin_community_space_uses.body }}{% else %}Workshops and classes · community group meetings · rehearsals · talks and screenings · small private events.{% endif %}</p>
+    <p class="text-zinc-300 leading-relaxed">{% editable "tin_community_space_uses" %}{% if site.data.snippets.tin_community_space_uses.body %}{{ site.data.snippets.tin_community_space_uses.body }}{% else %}Workshops and classes · community group meetings · rehearsals · talks and screenings · small private events.{% endif %}{% endeditable %}</p>
   </div>
 
-  {% if site.data.snippets.tin_community_space_details.body %}
+  {% editable "tin_community_space_details" %}{% if site.data.snippets.tin_community_space_details.body %}
   <div class="mt-8 text-zinc-300 leading-relaxed space-y-4">{{ site.data.snippets.tin_community_space_details.body }}</div>
-  {% endif %}
+  {% endif %}{% endeditable %}
 
   <div class="mt-10 pt-8 border-t border-zinc-800">
     <p class="text-sm text-zinc-400 mb-4">Interested? Tell us what you've got in mind and we'll help make it happen.</p>

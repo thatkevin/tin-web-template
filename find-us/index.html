@@ -60,10 +60,10 @@ permalink: /find-us/
       <div class="pt-4 border-t border-zinc-800">
         <h2 class="text-sm font-semibold uppercase tracking-wider text-zinc-500 mb-3">Getting here</h2>
         <ul class="space-y-2 text-sm text-zinc-400">
-          <li><strong class="text-zinc-300">By foot</strong> - {% if site.data.snippets.tin_find_us_foot.body %}{{ site.data.snippets.tin_find_us_foot.body }}{% else %}10 minutes from Coventry city centre via the canal towpath.{% endif %}</li>
-          <li><strong class="text-zinc-300">By bus</strong> - {% if site.data.snippets.tin_find_us_bus.body %}{{ site.data.snippets.tin_find_us_bus.body }}{% else %}Various routes stop on Ring Road. Follow signs to the Canal Basin.{% endif %}</li>
-          <li><strong class="text-zinc-300">By train</strong> - {% if site.data.snippets.tin_find_us_train.body %}{{ site.data.snippets.tin_find_us_train.body }}{% else %}Coventry station is about 15 minutes on foot.{% endif %}</li>
-          <li><strong class="text-zinc-300">Parking</strong> - {% if site.data.snippets.tin_find_us_parking.body %}{{ site.data.snippets.tin_find_us_parking.body }}{% else %}Pay and display on the Canal Basin approach road, with additional city-centre car parks a short walk away.{% endif %}</li>
+          <li><strong class="text-zinc-300">By foot</strong> - {% editable "tin_find_us_foot" %}{% if site.data.snippets.tin_find_us_foot.body %}{{ site.data.snippets.tin_find_us_foot.body }}{% else %}10 minutes from Coventry city centre via the canal towpath.{% endif %}{% endeditable %}</li>
+          <li><strong class="text-zinc-300">By bus</strong> - {% editable "tin_find_us_bus" %}{% if site.data.snippets.tin_find_us_bus.body %}{{ site.data.snippets.tin_find_us_bus.body }}{% else %}Various routes stop on Ring Road. Follow signs to the Canal Basin.{% endif %}{% endeditable %}</li>
+          <li><strong class="text-zinc-300">By train</strong> - {% editable "tin_find_us_train" %}{% if site.data.snippets.tin_find_us_train.body %}{{ site.data.snippets.tin_find_us_train.body }}{% else %}Coventry station is about 15 minutes on foot.{% endif %}{% endeditable %}</li>
+          <li><strong class="text-zinc-300">Parking</strong> - {% editable "tin_find_us_parking" %}{% if site.data.snippets.tin_find_us_parking.body %}{{ site.data.snippets.tin_find_us_parking.body }}{% else %}Pay and display on the Canal Basin approach road, with additional city-centre car parks a short walk away.{% endif %}{% endeditable %}</li>
         </ul>
       </div>
     </div>

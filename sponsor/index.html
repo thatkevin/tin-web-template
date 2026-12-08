@@ -9,17 +9,17 @@ description: Sponsor The Tin - support grassroots music and arts in Coventry.
   <h1 class="text-4xl font-black tracking-tight mb-6">Sponsor The Tin</h1>
 
   <p class="text-zinc-300 text-base leading-relaxed mb-6">
-    {% if site.data.snippets.tin_sponsor_intro.body %}{{ site.data.snippets.tin_sponsor_intro.body }}{% else %}Businesses and organisations can sponsor events, projects, or the venue itself. Your support
+    {% editable "tin_sponsor_intro" %}{% if site.data.snippets.tin_sponsor_intro.body %}{{ site.data.snippets.tin_sponsor_intro.body }}{% else %}Businesses and organisations can sponsor events, projects, or the venue itself. Your support
     keeps our doors open, our tickets affordable, and our community projects running &mdash; while
-    connecting your brand with Coventry's grassroots music and arts scene.{% endif %}
+    connecting your brand with Coventry's grassroots music and arts scene.{% endif %}{% endeditable %}
   </p>
   <p class="text-zinc-400 text-sm leading-relaxed mb-8">
-    {% if site.data.snippets.tin_sponsor_detail.body %}{{ site.data.snippets.tin_sponsor_detail.body }}{% else %}We offer a range of packages and are always happy to talk through bespoke arrangements that
-    work for you. Sponsorship can support a single night, a whole project, or a season.{% endif %}
+    {% editable "tin_sponsor_detail" %}{% if site.data.snippets.tin_sponsor_detail.body %}{{ site.data.snippets.tin_sponsor_detail.body }}{% else %}We offer a range of packages and are always happy to talk through bespoke arrangements that
+    work for you. Sponsorship can support a single night, a whole project, or a season.{% endif %}{% endeditable %}
   </p>
 
   <h2 class="text-xl font-black mb-3">Ways to partner</h2>
-  {% if site.data.snippets.tin_sponsor_ways.body %}
+  {% editable "tin_sponsor_ways" %}{% if site.data.snippets.tin_sponsor_ways.body %}
   <div class="prose prose-invert prose-sm max-w-none text-zinc-400 mb-10 [&_ul]:list-disc [&_ul]:list-inside">{{ site.data.snippets.tin_sponsor_ways.html }}</div>
   {% else %}
   <ul class="list-disc list-inside text-sm text-zinc-400 leading-relaxed space-y-1.5 mb-10">
@@ -28,7 +28,7 @@ description: Sponsor The Tin - support grassroots music and arts in Coventry.
     <li>Venue and equipment support</li>
     <li>In-kind partnerships and corporate volunteering</li>
   </ul>
-  {% endif %}
+  {% endif %}{% endeditable %}
 
   <div class="flex gap-3 flex-wrap">
     <a href="/contact/" class="inline-block bg-tin-red text-white text-sm font-black px-6 py-3 rounded hover:bg-[#c0474d] transition-colors">Talk to us about sponsorship</a>
