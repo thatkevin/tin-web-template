@@ -17,3 +17,17 @@
 
 @source "./**/*.html";
 @source inline("{hover:,focus:,}{text,bg,border}-{tin-red,tin-yellow,tin-teal,delia-cyan,delia-red,boudica,los}");
+
+/* CMS-authored bodies sometimes carry emoji as <img> — e.g. WordPress's
+   s.w.org emoji SVGs pasted in with copied content. In .prose those inherit
+   the full-width image styling and blow up to the column width, so pin any
+   emoji image to inline text size. (#1212) */
+.prose img[src*="/emoji/"],
+.prose img.emoji,
+.prose img.wp-smiley {
+  display: inline;
+  width: 1em;
+  height: 1em;
+  margin: 0 0.05em;
+  vertical-align: -0.1em;
+}
