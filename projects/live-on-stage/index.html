@@ -20,17 +20,17 @@ title: Live on Stage - A Tin Music and Arts Project
   <div class="max-w-screen-xl mx-auto">
     <div class="flex items-center gap-3 mb-6">
       <span class="w-2 h-2 rounded-full bg-los"></span>
-      <span class="text-xs tracking-widest uppercase text-los">A Tin Music and Arts Project</span>
+      <span class="text-xs tracking-widest uppercase text-los">{% editable "los_kicker" %}{{ site.data.snippets.los_kicker.body | default: "A Tin Music and Arts Project" }}{% endeditable %}</span>
     </div>
     <h1 class="text-6xl sm:text-8xl font-black tracking-tight leading-none mb-6 text-los">
-      Live on Stage
+      {% editable "los_hero_heading" %}{{ site.data.snippets.los_hero_heading.body | default: "Live on Stage" }}{% endeditable %}
     </h1>
     <p class="text-xl text-zinc-300 max-w-2xl leading-relaxed mb-8">
       {% if programme and programme.description %}{{ programme.description }}{% else %}Young musicians form bands, write songs, and perform live. For instrumentalists aged 11–18 at Grade 4 and above.{% endif %}
     </p>
     <div class="flex flex-wrap gap-3">
-      <a href="#programme" class="bg-los text-white text-sm font-black px-6 py-3 rounded hover:opacity-90 transition-opacity">Upcoming sessions</a>
-      <a href="/#support" class="border border-los text-los text-sm font-bold px-6 py-3 rounded hover:bg-los hover:text-white transition-colors">Support Live on Stage</a>
+      <a href="#programme" class="bg-los text-white text-sm font-black px-6 py-3 rounded hover:opacity-90 transition-opacity">{% editable "los_cta_sessions" %}{{ site.data.snippets.los_cta_sessions.body | default: "Upcoming sessions" }}{% endeditable %}</a>
+      <a href="/#support" class="border border-los text-los text-sm font-bold px-6 py-3 rounded hover:bg-los hover:text-white transition-colors">{% editable "los_cta_support" %}{{ site.data.snippets.los_cta_support.body | default: "Support Live on Stage" }}{% endeditable %}</a>
     </div>
   </div>
 </section>
@@ -41,15 +41,15 @@ title: Live on Stage - A Tin Music and Arts Project
 <section class="py-16 px-4 sm:px-6 bg-zinc-950">
   <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
     <div>
-      <p class="text-xs tracking-widest uppercase text-los mb-4">The programme</p>
-      <h2 class="text-3xl font-black tracking-tight mb-6">Making musicians</h2>
-      <p class="text-sm text-zinc-400 leading-relaxed mb-4">Live on Stage is The Tin's youth music programme for instrumentalists aged 11–18 at Grade 4 and above. Young musicians are brought together to form bands, collaborate on original songs, and perform live.</p>
-      <p class="text-sm text-zinc-400 leading-relaxed mb-4">Sessions run on Monday evenings at the Coal Vaults. At the end of each term, bands perform a showcase concert on the Tin's stage - often for the first time.</p>
-      <p class="text-sm text-zinc-400 leading-relaxed">The programme costs £80 per term - deliberately kept low because we believe access to music shouldn't depend on your family's income.</p>
+      <p class="text-xs tracking-widest uppercase text-los mb-4">{% editable "los_about_kicker" %}{{ site.data.snippets.los_about_kicker.body | default: "The programme" }}{% endeditable %}</p>
+      <h2 class="text-3xl font-black tracking-tight mb-6">{% editable "los_about_heading" %}{{ site.data.snippets.los_about_heading.body | default: "Making musicians" }}{% endeditable %}</h2>
+      <p class="text-sm text-zinc-400 leading-relaxed mb-4">{% editable "los_about_p1" %}{{ site.data.snippets.los_about_p1.body | default: "Live on Stage is The Tin's youth music programme for instrumentalists aged 11–18 at Grade 4 and above. Young musicians are brought together to form bands, collaborate on original songs, and perform live." }}{% endeditable %}</p>
+      <p class="text-sm text-zinc-400 leading-relaxed mb-4">{% editable "los_about_p2" %}{{ site.data.snippets.los_about_p2.body | default: "Sessions run on Monday evenings at the Coal Vaults. At the end of each term, bands perform a showcase concert on the Tin's stage - often for the first time." }}{% endeditable %}</p>
+      <p class="text-sm text-zinc-400 leading-relaxed">{% editable "los_about_p3" %}{{ site.data.snippets.los_about_p3.body | default: "The programme costs £80 per term - deliberately kept low because we believe access to music shouldn't depend on your family's income." }}{% endeditable %}</p>
     </div>
     <div class="flex flex-col gap-4">
       <div class="bg-zinc-900 rounded-xl p-6">
-        <h3 class="text-sm font-bold text-los mb-3">Who it's for</h3>
+        <h3 class="text-sm font-bold text-los mb-3">{% editable "los_whoitsfor_heading" %}{{ site.data.snippets.los_whoitsfor_heading.body | default: "Who it's for" }}{% endeditable %}</h3>
         <ul class="flex flex-col gap-2 text-sm text-zinc-400">
           <li class="flex items-start gap-2"><span class="text-los mt-0.5">→</span> Instrumentalists aged 11–18</li>
           <li class="flex items-start gap-2"><span class="text-los mt-0.5">→</span> Grade 4 or above on your instrument</li>
@@ -58,7 +58,7 @@ title: Live on Stage - A Tin Music and Arts Project
         </ul>
       </div>
       <div class="bg-zinc-900 rounded-xl p-6">
-        <h3 class="text-sm font-bold text-los mb-3">Practicalities</h3>
+        <h3 class="text-sm font-bold text-los mb-3">{% editable "los_practicalities_heading" %}{{ site.data.snippets.los_practicalities_heading.body | default: "Practicalities" }}{% endeditable %}</h3>
         <ul class="flex flex-col gap-2 text-sm text-zinc-400">
           <li class="flex items-start gap-2"><span class="text-los mt-0.5">→</span> Mondays, The Coal Vaults</li>
           <li class="flex items-start gap-2"><span class="text-los mt-0.5">→</span> £80 per term</li>
@@ -72,8 +72,8 @@ title: Live on Stage - A Tin Music and Arts Project
 <!-- Upcoming sessions -->
 <section id="programme" class="py-16 px-4 sm:px-6 bg-black border-t border-zinc-900">
   <div class="max-w-screen-xl mx-auto">
-    <p class="text-xs tracking-widest uppercase text-los mb-2">Upcoming</p>
-    <h2 class="text-3xl font-black tracking-tight mb-10">Sessions &amp; showcases</h2>
+    <p class="text-xs tracking-widest uppercase text-los mb-2">{% editable "los_sessions_kicker" %}{{ site.data.snippets.los_sessions_kicker.body | default: "Upcoming" }}{% endeditable %}</p>
+    <h2 class="text-3xl font-black tracking-tight mb-10">{% editable "los_sessions_heading" %}{{ site.data.snippets.los_sessions_heading.body | default: "Sessions &amp; showcases" }}{% endeditable %}</h2>
 
     {% if programme %}
       {% assign prog_events = programme.events %}
@@ -102,19 +102,19 @@ title: Live on Stage - A Tin Music and Arts Project
         {% endfor %}
       </div>
       {% else %}
-      <p class="text-zinc-500 text-sm">Next term's sessions will be announced soon.</p>
+      <p class="text-zinc-500 text-sm">{% editable "los_sessions_empty" %}{{ site.data.snippets.los_sessions_empty.body | default: "Next term's sessions will be announced soon." }}{% endeditable %}</p>
       {% endif %}
     {% else %}
-    <p class="text-zinc-500 text-sm">Session information coming soon.</p>
+    <p class="text-zinc-500 text-sm">{% editable "los_sessions_info_empty" %}{{ site.data.snippets.los_sessions_info_empty.body | default: "Session information coming soon." }}{% endeditable %}</p>
     {% endif %}
 
     <div class="mt-10 p-6 bg-zinc-900 rounded flex flex-col sm:flex-row sm:items-center gap-4">
       <div class="flex-1">
-        <p class="text-sm font-bold text-white mb-1">Interested in joining?</p>
+        <p class="text-sm font-bold text-white mb-1">{% editable "los_join_heading" %}{{ site.data.snippets.los_join_heading.body | default: "Interested in joining?" }}{% endeditable %}</p>
         {% if site.data.settings.email %}
         <p class="text-sm text-zinc-400">Drop us an email at <a href="mailto:{{ site.data.settings.email }}" class="text-los hover:underline">{{ site.data.settings.email }}</a> to find out when applications open for the next term.</p>
         {% else %}
-        <p class="text-sm text-zinc-400">Get in touch to find out when applications open for the next term.</p>
+        <p class="text-sm text-zinc-400">{% editable "los_join_body" %}{{ site.data.snippets.los_join_body.body | default: "Get in touch to find out when applications open for the next term." }}{% endeditable %}</p>
         {% endif %}
       </div>
     </div>
@@ -125,13 +125,13 @@ title: Live on Stage - A Tin Music and Arts Project
 <section class="py-16 px-4 sm:px-6 bg-zinc-900 border-t border-zinc-800">
   <div class="max-w-screen-xl mx-auto flex flex-col md:flex-row gap-8 items-center">
     <div class="flex-1">
-      <p class="text-xs tracking-widest uppercase text-tin-yellow mb-2">This is The Tin's work</p>
-      <h2 class="text-2xl font-black tracking-tight mb-3">Live on Stage is only possible because of your support</h2>
-      <p class="text-sm text-zinc-400 leading-relaxed max-w-xl">As a registered charity, The Tin relies on donations, grants, and fundraising to keep Live on Stage running and affordable. Every donation helps keep the programme accessible to young musicians from all backgrounds.</p>
+      <p class="text-xs tracking-widest uppercase text-tin-yellow mb-2">{% editable "los_support_kicker" %}{{ site.data.snippets.los_support_kicker.body | default: "This is The Tin's work" }}{% endeditable %}</p>
+      <h2 class="text-2xl font-black tracking-tight mb-3">{% editable "los_support_heading" %}{{ site.data.snippets.los_support_heading.body | default: "Live on Stage is only possible because of your support" }}{% endeditable %}</h2>
+      <p class="text-sm text-zinc-400 leading-relaxed max-w-xl">{% editable "los_support_body" %}{{ site.data.snippets.los_support_body.body | default: "As a registered charity, The Tin relies on donations, grants, and fundraising to keep Live on Stage running and affordable. Every donation helps keep the programme accessible to young musicians from all backgrounds." }}{% endeditable %}</p>
     </div>
     <div class="flex flex-col gap-3 flex-shrink-0">
-      <a href="/#support" class="bg-tin-red text-white text-sm font-black px-8 py-3 rounded hover:bg-[#c0474d] transition-colors text-center">Donate to The Tin</a>
-      <a href="/#newsletter" class="border border-zinc-600 text-zinc-300 text-sm font-semibold px-8 py-3 rounded hover:border-white hover:text-white transition-colors text-center">Stay in the Loop</a>
+      <a href="/#support" class="bg-tin-red text-white text-sm font-black px-8 py-3 rounded hover:bg-[#c0474d] transition-colors text-center">{% editable "los_donate_label" %}{{ site.data.snippets.los_donate_label.body | default: "Donate to The Tin" }}{% endeditable %}</a>
+      <a href="/#newsletter" class="border border-zinc-600 text-zinc-300 text-sm font-semibold px-8 py-3 rounded hover:border-white hover:text-white transition-colors text-center">{% editable "los_loop_label" %}{{ site.data.snippets.los_loop_label.body | default: "Stay in the Loop" }}{% endeditable %}</a>
     </div>
   </div>
 </section>
