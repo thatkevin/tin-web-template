@@ -6,15 +6,15 @@ redirect_from:
   - /support-us
 ---
 <div class="max-w-screen-xl mx-auto px-4 sm:px-6 py-14">
-  <p class="text-xs tracking-widest uppercase text-tin-red mb-2">Make a difference</p>
-  <h1 class="text-4xl font-black tracking-tight mb-4">Support Us</h1>
+  <p class="text-xs tracking-widest uppercase text-tin-red mb-2">{% editable "tin_support_kicker" %}{{ site.data.snippets.tin_support_kicker.body | default: "Make a difference" }}{% endeditable %}</p>
+  <h1 class="text-4xl font-black tracking-tight mb-4">{% editable "tin_support_heading" %}{{ site.data.snippets.tin_support_heading.body | default: "Support Us" }}{% endeditable %}</h1>
   <p class="text-zinc-400 text-sm leading-relaxed max-w-2xl mb-8">
     {% editable "tin_support_intro" %}{% if site.data.snippets.tin_support_intro.body %}{{ site.data.snippets.tin_support_intro.body }}{% else %}The Tin is a registered charity. We rely on donations and fundraising to keep our doors open, our events affordable, and our community projects running. Every pound helps.{% endif %}{% endeditable %}
   </p>
 
   {% comment %} #609/#637: short "where your support goes" blurb — editable via the tin_support_where_goes snippet (markdown) {% endcomment %}
   <div class="max-w-2xl border-l-2 border-tin-red pl-5 mb-12">
-    <p class="text-xs font-bold tracking-widest uppercase text-zinc-500 mb-3">Where your support goes</p>
+    <p class="text-xs font-bold tracking-widest uppercase text-zinc-500 mb-3">{% editable "tin_support_where_goes_kicker" %}{{ site.data.snippets.tin_support_where_goes_kicker.body | default: "Where your support goes" }}{% endeditable %}</p>
     {% editable "tin_support_where_goes" %}{% if site.data.snippets.tin_support_where_goes.body %}
     <div class="prose prose-invert prose-sm max-w-none text-zinc-300 marker:text-tin-red">{{ site.data.snippets.tin_support_where_goes.html }}</div>
     {% else %}
@@ -29,7 +29,7 @@ redirect_from:
   <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-zinc-800 mb-10">
 
     <div class="bg-zinc-950 p-8">
-      <h2 class="text-xl font-black mb-3">Donate</h2>
+      <h2 class="text-xl font-black mb-3">{% editable "tin_support_donate_heading" %}{{ site.data.snippets.tin_support_donate_heading.body | default: "Donate" }}{% endeditable %}</h2>
       <p class="text-sm text-zinc-400 leading-relaxed mb-6">{% editable "tin_support_donate" %}{% if site.data.snippets.tin_support_donate.body %}{{ site.data.snippets.tin_support_donate.body }}{% else %}A one-off or regular donation helps us fund free events, subsidise tickets, and support emerging artists who can't afford to take risks.{% endif %}{% endeditable %}</p>
       {% if site.data.settings.donate_url %}
       <a href="{{ site.data.settings.donate_url }}" target="_blank" rel="noopener"
@@ -40,23 +40,23 @@ redirect_from:
     </div>
 
     <div class="bg-zinc-950 p-8">
-      <h2 class="text-xl font-black mb-3">Volunteer</h2>
+      <h2 class="text-xl font-black mb-3">{% editable "tin_support_volunteer_heading" %}{{ site.data.snippets.tin_support_volunteer_heading.body | default: "Volunteer" }}{% endeditable %}</h2>
       <p class="text-sm text-zinc-400 leading-relaxed mb-6">{% editable "tin_support_volunteer" %}{% if site.data.snippets.tin_support_volunteer.body %}{{ site.data.snippets.tin_support_volunteer.body }}{% else %}Give your time instead of (or as well as) money. We always need bar staff, door staff, and people to help us run events and projects.{% endif %}{% endeditable %}</p>
-      <a href="/volunteer/" class="inline-block border border-zinc-600 text-white text-sm font-bold px-6 py-3 rounded hover:border-white transition-colors">Get involved</a>
+      <a href="/volunteer/" class="inline-block border border-zinc-600 text-white text-sm font-bold px-6 py-3 rounded hover:border-white transition-colors">{% editable "tin_support_get_involved" %}{{ site.data.snippets.tin_support_get_involved.body | default: "Get involved" }}{% endeditable %}</a>
     </div>
 
     <div class="bg-zinc-950 p-8">
-      <h2 class="text-xl font-black mb-3">Sponsor</h2>
+      <h2 class="text-xl font-black mb-3">{% editable "tin_support_sponsor_heading" %}{{ site.data.snippets.tin_support_sponsor_heading.body | default: "Sponsor" }}{% endeditable %}</h2>
       <p class="text-sm text-zinc-400 leading-relaxed mb-6">{% editable "tin_support_sponsor" %}{% if site.data.snippets.tin_support_sponsor.body %}{{ site.data.snippets.tin_support_sponsor.body }}{% else %}Businesses and organisations can sponsor events, projects, or the venue itself. We offer a range of packages and are happy to talk bespoke arrangements.{% endif %}{% endeditable %}</p>
-      <a href="/sponsor/" class="inline-block border border-zinc-600 text-white text-sm font-bold px-6 py-3 rounded hover:border-white transition-colors">Sponsorship info</a>
+      <a href="/sponsor/" class="inline-block border border-zinc-600 text-white text-sm font-bold px-6 py-3 rounded hover:border-white transition-colors">{% editable "tin_support_sponsorship_info" %}{{ site.data.snippets.tin_support_sponsorship_info.body | default: "Sponsorship info" }}{% endeditable %}</a>
     </div>
 
     <div class="bg-zinc-950 p-8">
-      <h2 class="text-xl font-black mb-3">Spread the word</h2>
+      <h2 class="text-xl font-black mb-3">{% editable "tin_support_spread_heading" %}{{ site.data.snippets.tin_support_spread_heading.body | default: "Spread the word" }}{% endeditable %}</h2>
       <p class="text-sm text-zinc-400 leading-relaxed mb-6">{% editable "tin_support_spread" %}{% if site.data.snippets.tin_support_spread.body %}{{ site.data.snippets.tin_support_spread.body }}{% else %}Follow us, share our events, and tell your friends. Grassroots venues survive on word of mouth more than anything else.{% endif %}{% endeditable %}</p>
       <div class="flex gap-3 flex-wrap">
-        {% if site.data.settings.social.instagram %}<a href="{{ site.data.settings.social.instagram }}" target="_blank" rel="noopener" class="text-xs font-bold border border-zinc-700 px-3 py-1.5 rounded hover:border-white transition-colors">Instagram</a>{% endif %}
-        {% if site.data.settings.social.facebook %}<a href="{{ site.data.settings.social.facebook }}" target="_blank" rel="noopener" class="text-xs font-bold border border-zinc-700 px-3 py-1.5 rounded hover:border-white transition-colors">Facebook</a>{% endif %}
+        {% if site.data.settings.social.instagram %}<a href="{{ site.data.settings.social.instagram }}" target="_blank" rel="noopener" class="text-xs font-bold border border-zinc-700 px-3 py-1.5 rounded hover:border-white transition-colors">{% editable "tin_support_instagram" %}{{ site.data.snippets.tin_support_instagram.body | default: "Instagram" }}{% endeditable %}</a>{% endif %}
+        {% if site.data.settings.social.facebook %}<a href="{{ site.data.settings.social.facebook }}" target="_blank" rel="noopener" class="text-xs font-bold border border-zinc-700 px-3 py-1.5 rounded hover:border-white transition-colors">{% editable "tin_support_facebook" %}{{ site.data.snippets.tin_support_facebook.body | default: "Facebook" }}{% endeditable %}</a>{% endif %}
       </div>
     </div>
 

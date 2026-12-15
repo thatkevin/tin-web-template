@@ -4,8 +4,8 @@ title: Contact
 permalink: /contact/
 ---
 <div class="max-w-2xl mx-auto px-4 sm:px-6 py-14">
-  <p class="text-xs tracking-widest uppercase text-tin-yellow mb-2">Get in touch</p>
-  <h1 class="text-4xl font-black tracking-tight mb-8">Contact</h1>
+  <p class="text-xs tracking-widest uppercase text-tin-yellow mb-2">{% editable "tin_contact_kicker" %}{{ site.data.snippets.tin_contact_kicker.body | default: "Get in touch" }}{% endeditable %}</p>
+  <h1 class="text-4xl font-black tracking-tight mb-8">{% editable "tin_contact_heading" %}{{ site.data.snippets.tin_contact_heading.body | default: "Contact" }}{% endeditable %}</h1>
 
   <form id="tin-contact-form" action="/api/forms/contact" method="post" novalidate class="space-y-5">
 
@@ -39,7 +39,7 @@ permalink: /contact/
     <div>
       <button type="submit"
               class="bg-tin-yellow text-black text-sm font-black px-8 py-3 rounded hover:bg-[#d4b040] transition-colors">
-        Send message
+        {% editable "tin_contact_submit" %}{{ site.data.snippets.tin_contact_submit.body | default: "Send message" }}{% endeditable %}
       </button>
       <p id="tin-contact-msg" class="text-sm mt-3 hidden"></p>
     </div>

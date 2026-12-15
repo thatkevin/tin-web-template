@@ -294,3 +294,311 @@ content:
   label: 'Deliaphonic: support body'
   type: richtext
   scope: snippet
+- key: tin_about_heading
+  label: 'About: page heading'
+  type: text
+  scope: snippet
+- key: tin_about_highlight1_heading
+  label: 'About: highlight 1 heading'
+  type: text
+  scope: snippet
+- key: tin_about_highlight1_body
+  label: 'About: highlight 1 body'
+  type: richtext
+  scope: snippet
+- key: tin_about_highlight2_heading
+  label: 'About: highlight 2 heading'
+  type: text
+  scope: snippet
+- key: tin_about_highlight2_body
+  label: 'About: highlight 2 body'
+  type: richtext
+  scope: snippet
+- key: tin_about_highlight3_heading
+  label: 'About: highlight 3 heading'
+  type: text
+  scope: snippet
+- key: tin_about_highlight3_body
+  label: 'About: highlight 3 body'
+  type: richtext
+  scope: snippet
+- key: tin_about_board_kicker
+  label: 'About: board kicker'
+  type: text
+  scope: snippet
+- key: tin_about_trustees_heading
+  label: 'About: trustees heading'
+  type: text
+  scope: snippet
+- key: tin_about_thanks_kicker
+  label: 'About: thanks kicker'
+  type: text
+  scope: snippet
+- key: tin_about_funders_heading
+  label: 'About: funders heading'
+  type: text
+  scope: snippet
+- key: tin_contact_kicker
+  label: 'Contact: kicker'
+  type: text
+  scope: snippet
+- key: tin_contact_heading
+  label: 'Contact: page heading'
+  type: text
+  scope: snippet
+- key: tin_contact_submit
+  label: 'Contact: submit button'
+  type: text
+  scope: snippet
+- key: tin_support_kicker
+  label: 'Support: kicker'
+  type: text
+  scope: snippet
+- key: tin_support_heading
+  label: 'Support: page heading'
+  type: text
+  scope: snippet
+- key: tin_support_where_goes_kicker
+  label: 'Support: where support goes kicker'
+  type: text
+  scope: snippet
+- key: tin_support_donate_heading
+  label: 'Support: donate heading'
+  type: text
+  scope: snippet
+- key: tin_support_volunteer_heading
+  label: 'Support: volunteer heading'
+  type: text
+  scope: snippet
+- key: tin_support_get_involved
+  label: 'Support: get involved button'
+  type: text
+  scope: snippet
+- key: tin_support_sponsor_heading
+  label: 'Support: sponsor heading'
+  type: text
+  scope: snippet
+- key: tin_support_sponsorship_info
+  label: 'Support: sponsorship info button'
+  type: text
+  scope: snippet
+- key: tin_support_spread_heading
+  label: 'Support: spread the word heading'
+  type: text
+  scope: snippet
+- key: tin_support_instagram
+  label: 'Support: Instagram link label'
+  type: text
+  scope: snippet
+- key: tin_support_facebook
+  label: 'Support: Facebook link label'
+  type: text
+  scope: snippet
+- key: tin_volunteer_kicker
+  label: 'Volunteer: kicker'
+  type: text
+  scope: snippet
+- key: tin_volunteer_heading
+  label: 'Volunteer: page heading'
+  type: text
+  scope: snippet
+- key: tin_volunteer_ways_heading
+  label: 'Volunteer: ways to help heading'
+  type: text
+  scope: snippet
+- key: tin_volunteer_register
+  label: 'Volunteer: register button'
+  type: text
+  scope: snippet
+- key: tin_volunteer_email
+  label: 'Volunteer: email button'
+  type: text
+  scope: snippet
+- key: tin_sponsor_kicker
+  label: 'Sponsor: kicker'
+  type: text
+  scope: snippet
+- key: tin_sponsor_heading
+  label: 'Sponsor: page heading'
+  type: text
+  scope: snippet
+- key: tin_sponsor_ways_heading
+  label: 'Sponsor: ways to partner heading'
+  type: text
+  scope: snippet
+- key: tin_sponsor_talk
+  label: 'Sponsor: talk to us button'
+  type: text
+  scope: snippet
+- key: tin_sponsor_email
+  label: 'Sponsor: email button'
+  type: text
+  scope: snippet
+- key: tin_newsletter_kicker
+  label: 'Newsletter page: kicker'
+  type: text
+  scope: snippet
+- key: tin_newsletter_page_heading
+  label: 'Newsletter page: heading'
+  type: text
+  scope: snippet
+- key: tin_newsletter_subscribe
+  label: 'Newsletter page: subscribe button'
+  type: text
+  scope: snippet
+- key: tin_newsletter_recent_news
+  label: 'Newsletter page: recent news heading'
+  type: text
+  scope: snippet
+- key: tin_newsletter_all_news
+  label: 'Newsletter page: all news link'
+  type: text
+  scope: snippet
+- key: tin_accessibility_kicker
+  label: 'Accessibility: kicker'
+  type: text
+  scope: snippet
+- key: tin_accessibility_heading
+  label: 'Accessibility: page heading'
+  type: text
+  scope: snippet
+- key: tin_accessibility_at_venue_heading
+  label: 'Accessibility: at the venue heading'
+  type: text
+  scope: snippet
+- key: tin_accessibility_access_features_heading
+  label: 'Accessibility: access features heading'
+  type: text
+  scope: snippet
+- key: tin_accessibility_getting_here_heading
+  label: 'Accessibility: getting here heading'
+  type: text
+  scope: snippet
+- key: tin_accessibility_find_us_link
+  label: 'Accessibility: Find Us link label'
+  type: text
+  scope: snippet
+- key: tin_accessibility_cta_needs
+  label: 'Accessibility: access needs button'
+  type: text
+  scope: snippet
+- key: tin_accessibility_cta_email
+  label: 'Accessibility: email button'
+  type: text
+  scope: snippet
+- key: tin_findus_kicker
+  label: 'Find Us: kicker'
+  type: text
+  scope: snippet
+- key: tin_findus_heading
+  label: 'Find Us: page heading'
+  type: text
+  scope: snippet
+- key: tin_findus_address_heading
+  label: 'Find Us: address heading'
+  type: text
+  scope: snippet
+- key: tin_findus_phone_heading
+  label: 'Find Us: phone heading'
+  type: text
+  scope: snippet
+- key: tin_findus_email_heading
+  label: 'Find Us: email heading'
+  type: text
+  scope: snippet
+- key: tin_findus_maps_button
+  label: 'Find Us: Google Maps button'
+  type: text
+  scope: snippet
+- key: tin_findus_what3words_heading
+  label: 'Find Us: what3words heading'
+  type: text
+  scope: snippet
+- key: tin_findus_what3words_note
+  label: 'Find Us: what3words note'
+  type: text
+  scope: snippet
+- key: tin_findus_getting_here_heading
+  label: 'Find Us: getting here heading'
+  type: text
+  scope: snippet
+- key: tin_findus_hire_intro
+  label: 'Find Us: hire intro'
+  type: richtext
+  scope: snippet
+- key: tin_findus_hire_venue
+  label: 'Find Us: venue hire button'
+  type: text
+  scope: snippet
+- key: tin_findus_hire_rehearsal
+  label: 'Find Us: rehearsal rooms button'
+  type: text
+  scope: snippet
+- key: tin_findus_hire_community
+  label: 'Find Us: community space button'
+  type: text
+  scope: snippet
+- key: tin_community_kicker
+  label: 'Community space: kicker'
+  type: text
+  scope: snippet
+- key: tin_community_heading
+  label: 'Community space: page heading'
+  type: text
+  scope: snippet
+- key: tin_community_good_for_heading
+  label: 'Community space: good for heading'
+  type: text
+  scope: snippet
+- key: tin_community_enquire_intro
+  label: 'Community space: enquire intro'
+  type: richtext
+  scope: snippet
+- key: tin_community_cta_enquire
+  label: 'Community space: enquire button'
+  type: text
+  scope: snippet
+- key: tin_community_cta_venue
+  label: 'Community space: venue hire button'
+  type: text
+  scope: snippet
+- key: tin_community_cta_rehearsal
+  label: 'Community space: rehearsal rooms button'
+  type: text
+  scope: snippet
+- key: tin_artists_kicker
+  label: 'Artists: kicker'
+  type: text
+  scope: snippet
+- key: tin_artists_heading
+  label: 'Artists: page heading'
+  type: text
+  scope: snippet
+- key: tin_artists_view_more
+  label: 'Artists: view more button'
+  type: text
+  scope: snippet
+- key: tin_artists_no_match
+  label: 'Artists: no match message'
+  type: text
+  scope: snippet
+- key: tin_artists_clear
+  label: 'Artists: clear search button'
+  type: text
+  scope: snippet
+- key: tin_artists_empty
+  label: 'Artists: empty state message'
+  type: text
+  scope: snippet
+- key: tin_news_kicker
+  label: 'News: kicker'
+  type: text
+  scope: snippet
+- key: tin_news_heading
+  label: 'News: page heading'
+  type: text
+  scope: snippet
+- key: tin_news_empty
+  label: 'News: empty state message'
+  type: text
+  scope: snippet
