@@ -2,6 +2,7 @@
 layout: default
 ---
 {% assign group = site.data.page_groups[page.parent_slug] %}
+{% unless group %}{% assign group = site.data.page_groups[page.slug] %}{% endunless %}
 {% assign has_subnav = false %}
 {% if group and group.children.size > 0 %}{% assign has_subnav = true %}{% endif %}
 
@@ -59,7 +60,7 @@ layout: default
                 prose-headings:font-black prose-headings:text-white
                 prose-a:text-tin-yellow prose-a:no-underline hover:prose-a:underline
                 prose-strong:text-white prose-li:text-zinc-300 prose-p:text-zinc-300">
-      {{ content }}
+      {% editable_record "page" page.id %}{{ content }}{% endeditable_record %}
     </div>
 
   </article>
