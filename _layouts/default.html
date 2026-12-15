@@ -173,7 +173,7 @@
       <div>
         <h3 class="text-[10px] font-bold tracking-widest uppercase text-tin-red mb-4">Who We Are</h3>
         <p class="text-sm text-zinc-400 leading-relaxed mb-5">{% editable "tin_about_who_we_are" %}{% if site.data.snippets.tin_about_who_we_are %}{{ site.data.snippets.tin_about_who_we_are.body }}{% else %}The Tin is a registered charity (No. {{ site.data.settings.charity_number | default: "1152636" }}) running a grassroots music venue and arts organisation at the Canal Basin in Coventry. Every ticket and donation helps us support local artists, nurture new talent, and keep culture accessible to everyone.{% endif %}{% endeditable %}</p>
-        <a href="/about" class="text-sm font-semibold text-white hover:text-tin-yellow transition-colors">Our mission →</a>
+        <a href="/about/" class="text-sm font-semibold text-white hover:text-tin-yellow transition-colors">Our mission →</a>
       </div>
       <div>
         <h3 class="text-[10px] font-bold tracking-widest uppercase text-tin-red mb-4">Our Venue</h3>
@@ -183,7 +183,7 @@
       <div>
         <h3 class="text-[10px] font-bold tracking-widest uppercase text-tin-red mb-4">Accessibility</h3>
         <p class="text-sm text-zinc-400 leading-relaxed mb-5">{% editable "tin_about_accessibility" %}{% if site.data.snippets.tin_about_accessibility %}{{ site.data.snippets.tin_about_accessibility.body }}{% else %}Step-free access, accessible facilities, and clear information to help you plan a comfortable visit to the Coal Vaults.{% endif %}{% endeditable %}</p>
-        <a href="/accessibility/" class="text-sm font-semibold text-white hover:text-tin-yellow transition-colors">Plan your visit →</a>
+        <a href="/about/accessibility/" class="text-sm font-semibold text-white hover:text-tin-yellow transition-colors">Plan your visit →</a>
       </div>
       {% endif %}
     </div>
@@ -347,9 +347,9 @@
             </li>
             {% endfor %}
             {% elsif megaid == "about" %}
-            <li><a href="/about" class="mob-link flex items-center py-2.5 text-xl font-semibold text-zinc-100 hover:text-tin-red transition-colors">Who we are</a></li>
+            <li><a href="/about/" class="mob-link flex items-center py-2.5 text-xl font-semibold text-zinc-100 hover:text-tin-red transition-colors">Who we are</a></li>
             <li><a href="/#find-us" class="mob-link flex items-center py-2.5 text-xl font-semibold text-zinc-100 hover:text-tin-red transition-colors">Our venue</a></li>
-            <li><a href="/accessibility/" class="mob-link flex items-center py-2.5 text-xl font-semibold text-zinc-100 hover:text-tin-red transition-colors">Accessibility</a></li>
+            <li><a href="/about/accessibility/" class="mob-link flex items-center py-2.5 text-xl font-semibold text-zinc-100 hover:text-tin-red transition-colors">Accessibility</a></li>
             {% elsif megaid == "projects" %}
             <li><a href="https://deliaphonic.gigkit.site" class="mob-link flex items-center py-2.5 text-xl font-semibold text-zinc-100 hover:text-tin-red transition-colors">Deliaphonic</a></li>
             <li><a href="https://boudicafestival.co.uk" class="mob-link flex items-center py-2.5 text-xl font-semibold text-zinc-100 hover:text-tin-red transition-colors">Boudica Festival</a></li>
@@ -437,8 +437,8 @@
             <h4 class="text-xs font-bold tracking-widest uppercase text-zinc-600 mb-3">Visit</h4>
             <ul class="flex flex-col gap-2 text-sm text-zinc-400">
               <li><a href="/events" class="hover:text-white">All Events</a></li>
-              <li><a href="/find-us/" class="hover:text-white">Find Us</a></li>
-              <li><a href="/accessibility/" class="hover:text-white">Accessibility</a></li>
+              <li><a href="/about/find-us/" class="hover:text-white">Find Us</a></li>
+              <li><a href="/about/accessibility/" class="hover:text-white">Accessibility</a></li>
             </ul>
           </div>
           <div>
@@ -489,7 +489,7 @@
       <div class="pt-6 border-t border-zinc-900 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-zinc-600">
         <p>&copy; {{ site.time | date: "%Y" }} {{ site.data.settings.name }}. Registered Charity No. {{ site.data.settings.charity_number | default: "1152636" }}.</p>
         <div class="flex gap-4">
-          <a href="/privacy" class="hover:text-white">Privacy</a>
+          <a href="/about/privacy-policy/" class="hover:text-white">Privacy</a>
         </div>
       </div>
 
