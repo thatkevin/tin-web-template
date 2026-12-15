@@ -4,8 +4,8 @@ title: News
 permalink: /news/
 ---
 <div class="max-w-screen-xl mx-auto px-4 sm:px-6 py-14">
-  <p class="text-xs tracking-widest uppercase text-tin-yellow mb-2">Press &amp; announcements</p>
-  <h1 class="text-4xl font-black tracking-tight mb-10">News &amp; blogs</h1>
+  <p class="text-xs tracking-widest uppercase text-tin-yellow mb-2">{% editable "tin_news_kicker" %}{{ site.data.snippets.tin_news_kicker.body | default: "Press &amp; announcements" }}{% endeditable %}</p>
+  <h1 class="text-4xl font-black tracking-tight mb-10">{% editable "tin_news_heading" %}{{ site.data.snippets.tin_news_heading.body | default: "News &amp; blogs" }}{% endeditable %}</h1>
 
   {% if site.data.news_items.size > 0 %}
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -40,6 +40,6 @@ permalink: /news/
     {% endfor %}
   </div>
   {% else %}
-  <p class="text-zinc-500 text-sm">No news yet - check back soon.</p>
+  <p class="text-zinc-500 text-sm">{% editable "tin_news_empty" %}{{ site.data.snippets.tin_news_empty.body | default: "No news yet - check back soon." }}{% endeditable %}</p>
   {% endif %}
 </div>

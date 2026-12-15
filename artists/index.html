@@ -7,8 +7,8 @@ permalink: /artists/
 <div class="max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
 
   <div class="mb-10">
-    <p class="text-xs tracking-widest uppercase text-tin-red mb-1">Who's played here</p>
-    <h1 class="text-4xl font-black tracking-tight">Artists</h1>
+    <p class="text-xs tracking-widest uppercase text-tin-red mb-1">{% editable "tin_artists_kicker" %}{{ site.data.snippets.tin_artists_kicker.body | default: "Who's played here" }}{% endeditable %}</p>
+    <h1 class="text-4xl font-black tracking-tight">{% editable "tin_artists_heading" %}{{ site.data.snippets.tin_artists_heading.body | default: "Artists" }}{% endeditable %}</h1>
   </div>
 
   {% if site.data.artists.size > 0 %}
@@ -47,15 +47,15 @@ permalink: /artists/
 
   <div id="artists-view-more" class="hidden mt-8 text-center">
     <button type="button" id="artists-view-more-btn" class="inline-flex items-center gap-2 text-sm font-bold text-zinc-300 bg-zinc-900 hover:bg-zinc-800 hover:text-white border border-zinc-700 rounded-full px-5 py-2.5 transition-colors">
-      View more
+      {% editable "tin_artists_view_more" %}{{ site.data.snippets.tin_artists_view_more.body | default: "View more" }}{% endeditable %}
       <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
     </button>
   </div>
 
-  <p id="artists-empty" class="hidden text-sm text-zinc-500 mt-6">No artists match your search. <button type="button" id="artists-reset" class="text-tin-yellow hover:underline font-semibold">Clear</button></p>
+  <p id="artists-empty" class="hidden text-sm text-zinc-500 mt-6">{% editable "tin_artists_no_match" %}{{ site.data.snippets.tin_artists_no_match.body | default: "No artists match your search." }}{% endeditable %} <button type="button" id="artists-reset" class="text-tin-yellow hover:underline font-semibold">{% editable "tin_artists_clear" %}{{ site.data.snippets.tin_artists_clear.body | default: "Clear" }}{% endeditable %}</button></p>
 
   {% else %}
-  <p class="text-zinc-500">No artists listed yet — check back soon.</p>
+  <p class="text-zinc-500">{% editable "tin_artists_empty" %}{{ site.data.snippets.tin_artists_empty.body | default: "No artists listed yet — check back soon." }}{% endeditable %}</p>
   {% endif %}
 </div>
 

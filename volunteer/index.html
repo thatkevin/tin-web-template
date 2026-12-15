@@ -5,8 +5,8 @@ permalink: /volunteer/
 description: Volunteer with The Tin - a grassroots music and arts charity in Coventry.
 ---
 <div class="max-w-3xl mx-auto px-4 sm:px-6 py-14">
-  <p class="text-xs tracking-widest uppercase text-tin-red mb-2">Get involved</p>
-  <h1 class="text-4xl font-black tracking-tight mb-6">Volunteer</h1>
+  <p class="text-xs tracking-widest uppercase text-tin-red mb-2">{% editable "tin_volunteer_kicker" %}{{ site.data.snippets.tin_volunteer_kicker.body | default: "Get involved" }}{% endeditable %}</p>
+  <h1 class="text-4xl font-black tracking-tight mb-6">{% editable "tin_volunteer_heading" %}{{ site.data.snippets.tin_volunteer_heading.body | default: "Volunteer" }}{% endeditable %}</h1>
 
   <p class="text-zinc-300 text-base leading-relaxed mb-6">
     {% editable "tin_volunteer_intro" %}{% if site.data.snippets.tin_volunteer_intro.body %}{{ site.data.snippets.tin_volunteer_intro.body }}{% else %}The Tin runs on the energy of its people. As a registered charity, we rely on volunteers to
@@ -18,7 +18,7 @@ description: Volunteer with The Tin - a grassroots music and arts charity in Cov
     regular slot, there's a place for you here.{% endif %}{% endeditable %}
   </p>
 
-  <h2 class="text-xl font-black mb-3">Ways to help</h2>
+  <h2 class="text-xl font-black mb-3">{% editable "tin_volunteer_ways_heading" %}{{ site.data.snippets.tin_volunteer_ways_heading.body | default: "Ways to help" }}{% endeditable %}</h2>
   {% editable "tin_volunteer_ways" %}{% if site.data.snippets.tin_volunteer_ways.body %}
   <div class="prose prose-invert prose-sm max-w-none text-zinc-400 mb-10 [&_ul]:list-disc [&_ul]:list-inside">{{ site.data.snippets.tin_volunteer_ways.html }}</div>
   {% else %}
@@ -31,8 +31,8 @@ description: Volunteer with The Tin - a grassroots music and arts charity in Cov
   {% endif %}{% endeditable %}
 
   <div class="flex gap-3 flex-wrap">
-    <a href="/contact/" class="inline-block bg-tin-red text-white text-sm font-black px-6 py-3 rounded hover:bg-[#c0474d] transition-colors">Register your interest</a>
-    <a href="mailto:{{ site.data.settings.email }}" class="inline-block border border-zinc-600 text-white text-sm font-bold px-6 py-3 rounded hover:border-white transition-colors">Email us</a>
+    <a href="/contact/" class="inline-block bg-tin-red text-white text-sm font-black px-6 py-3 rounded hover:bg-[#c0474d] transition-colors">{% editable "tin_volunteer_register" %}{{ site.data.snippets.tin_volunteer_register.body | default: "Register your interest" }}{% endeditable %}</a>
+    <a href="mailto:{{ site.data.settings.email }}" class="inline-block border border-zinc-600 text-white text-sm font-bold px-6 py-3 rounded hover:border-white transition-colors">{% editable "tin_volunteer_email" %}{{ site.data.snippets.tin_volunteer_email.body | default: "Email us" }}{% endeditable %}</a>
   </div>
 
   <p class="text-xs text-zinc-600 mt-10">The Tin Music and Arts is a registered charity, no. {{ site.data.settings.charity_number | default: "1152636" }}.</p>

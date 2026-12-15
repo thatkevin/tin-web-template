@@ -5,8 +5,8 @@ permalink: /sponsor/
 description: Sponsor The Tin - support grassroots music and arts in Coventry.
 ---
 <div class="max-w-3xl mx-auto px-4 sm:px-6 py-14">
-  <p class="text-xs tracking-widest uppercase text-tin-red mb-2">Partner with us</p>
-  <h1 class="text-4xl font-black tracking-tight mb-6">Sponsor The Tin</h1>
+  <p class="text-xs tracking-widest uppercase text-tin-red mb-2">{% editable "tin_sponsor_kicker" %}{{ site.data.snippets.tin_sponsor_kicker.body | default: "Partner with us" }}{% endeditable %}</p>
+  <h1 class="text-4xl font-black tracking-tight mb-6">{% editable "tin_sponsor_heading" %}{{ site.data.snippets.tin_sponsor_heading.body | default: "Sponsor The Tin" }}{% endeditable %}</h1>
 
   <p class="text-zinc-300 text-base leading-relaxed mb-6">
     {% editable "tin_sponsor_intro" %}{% if site.data.snippets.tin_sponsor_intro.body %}{{ site.data.snippets.tin_sponsor_intro.body }}{% else %}Businesses and organisations can sponsor events, projects, or the venue itself. Your support
@@ -18,7 +18,7 @@ description: Sponsor The Tin - support grassroots music and arts in Coventry.
     work for you. Sponsorship can support a single night, a whole project, or a season.{% endif %}{% endeditable %}
   </p>
 
-  <h2 class="text-xl font-black mb-3">Ways to partner</h2>
+  <h2 class="text-xl font-black mb-3">{% editable "tin_sponsor_ways_heading" %}{{ site.data.snippets.tin_sponsor_ways_heading.body | default: "Ways to partner" }}{% endeditable %}</h2>
   {% editable "tin_sponsor_ways" %}{% if site.data.snippets.tin_sponsor_ways.body %}
   <div class="prose prose-invert prose-sm max-w-none text-zinc-400 mb-10 [&_ul]:list-disc [&_ul]:list-inside">{{ site.data.snippets.tin_sponsor_ways.html }}</div>
   {% else %}
@@ -31,8 +31,8 @@ description: Sponsor The Tin - support grassroots music and arts in Coventry.
   {% endif %}{% endeditable %}
 
   <div class="flex gap-3 flex-wrap">
-    <a href="/contact/" class="inline-block bg-tin-red text-white text-sm font-black px-6 py-3 rounded hover:bg-[#c0474d] transition-colors">Talk to us about sponsorship</a>
-    <a href="mailto:{{ site.data.settings.email }}" class="inline-block border border-zinc-600 text-white text-sm font-bold px-6 py-3 rounded hover:border-white transition-colors">Email us</a>
+    <a href="/contact/" class="inline-block bg-tin-red text-white text-sm font-black px-6 py-3 rounded hover:bg-[#c0474d] transition-colors">{% editable "tin_sponsor_talk" %}{{ site.data.snippets.tin_sponsor_talk.body | default: "Talk to us about sponsorship" }}{% endeditable %}</a>
+    <a href="mailto:{{ site.data.settings.email }}" class="inline-block border border-zinc-600 text-white text-sm font-bold px-6 py-3 rounded hover:border-white transition-colors">{% editable "tin_sponsor_email" %}{{ site.data.snippets.tin_sponsor_email.body | default: "Email us" }}{% endeditable %}</a>
   </div>
 
   <p class="text-xs text-zinc-600 mt-10">The Tin Music and Arts is a registered charity, no. {{ site.data.settings.charity_number | default: "1152636" }}.</p>

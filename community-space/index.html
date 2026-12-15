@@ -4,8 +4,8 @@ title: Community Space Hire
 permalink: /community-space/
 ---
 <div class="max-w-3xl mx-auto px-4 sm:px-6 py-14">
-  <p class="text-xs tracking-widest uppercase text-tin-teal mb-2">Use our space</p>
-  <h1 class="text-4xl font-black tracking-tight mb-6">Community Space Hire</h1>
+  <p class="text-xs tracking-widest uppercase text-tin-teal mb-2">{% editable "tin_community_kicker" %}{{ site.data.snippets.tin_community_kicker.body | default: "Use our space" }}{% endeditable %}</p>
+  <h1 class="text-4xl font-black tracking-tight mb-6">{% editable "tin_community_heading" %}{{ site.data.snippets.tin_community_heading.body | default: "Community Space Hire" }}{% endeditable %}</h1>
 
   <div class="text-zinc-300 leading-relaxed space-y-4">
     {% editable "tin_community_space_intro" %}{% if site.data.snippets.tin_community_space_intro.body %}
@@ -16,7 +16,7 @@ permalink: /community-space/
   </div>
 
   <div class="mt-10 pt-8 border-t border-zinc-800">
-    <h2 class="text-sm font-semibold uppercase tracking-wider text-zinc-500 mb-3">Good for</h2>
+    <h2 class="text-sm font-semibold uppercase tracking-wider text-zinc-500 mb-3">{% editable "tin_community_good_for_heading" %}{{ site.data.snippets.tin_community_good_for_heading.body | default: "Good for" }}{% endeditable %}</h2>
     <p class="text-zinc-300 leading-relaxed">{% editable "tin_community_space_uses" %}{% if site.data.snippets.tin_community_space_uses.body %}{{ site.data.snippets.tin_community_space_uses.body }}{% else %}Workshops and classes · community group meetings · rehearsals · talks and screenings · small private events.{% endif %}{% endeditable %}</p>
   </div>
 
@@ -25,13 +25,13 @@ permalink: /community-space/
   {% endif %}{% endeditable %}
 
   <div class="mt-10 pt-8 border-t border-zinc-800">
-    <p class="text-sm text-zinc-400 mb-4">Interested? Tell us what you've got in mind and we'll help make it happen.</p>
+    <p class="text-sm text-zinc-400 mb-4">{% editable "tin_community_enquire_intro" %}{{ site.data.snippets.tin_community_enquire_intro.body | default: "Interested? Tell us what you've got in mind and we'll help make it happen." }}{% endeditable %}</p>
     <div class="flex flex-wrap gap-3">
       {% if site.data.settings.email %}
-      <a href="mailto:{{ site.data.settings.email }}?subject=Community%20space%20hire" class="bg-tin-yellow text-black text-sm font-black px-6 py-3 rounded hover:bg-[#d4b040] transition-colors">Enquire about hire</a>
+      <a href="mailto:{{ site.data.settings.email }}?subject=Community%20space%20hire" class="bg-tin-yellow text-black text-sm font-black px-6 py-3 rounded hover:bg-[#d4b040] transition-colors">{% editable "tin_community_cta_enquire" %}{{ site.data.snippets.tin_community_cta_enquire.body | default: "Enquire about hire" }}{% endeditable %}</a>
       {% endif %}
-      <a href="/venue-hire/" class="text-sm font-bold text-white border border-zinc-600 px-6 py-3 rounded hover:border-white transition-colors">Venue hire</a>
-      <a href="/rehearsal-rooms/" class="text-sm font-bold text-white border border-zinc-600 px-6 py-3 rounded hover:border-white transition-colors">Rehearsal rooms</a>
+      <a href="/venue-hire/" class="text-sm font-bold text-white border border-zinc-600 px-6 py-3 rounded hover:border-white transition-colors">{% editable "tin_community_cta_venue" %}{{ site.data.snippets.tin_community_cta_venue.body | default: "Venue hire" }}{% endeditable %}</a>
+      <a href="/rehearsal-rooms/" class="text-sm font-bold text-white border border-zinc-600 px-6 py-3 rounded hover:border-white transition-colors">{% editable "tin_community_cta_rehearsal" %}{{ site.data.snippets.tin_community_cta_rehearsal.body | default: "Rehearsal rooms" }}{% endeditable %}</a>
     </div>
   </div>
 </div>
