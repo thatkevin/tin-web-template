@@ -61,7 +61,7 @@ title: The Tin Music and Arts - Coventry
       <div class="absolute bottom-10 left-6 sm:left-12 max-w-xl z-10">
         <h2 class="text-4xl sm:text-5xl font-black tracking-tight leading-none mb-3">{% editable "tin_home_hero_empty_title" %}{% if site.data.snippets.tin_home_hero_empty_title.body %}{{ site.data.snippets.tin_home_hero_empty_title.body }}{% else %}Live Music in Coventry{% endif %}{% endeditable %}</h2>
         <p class="text-sm text-zinc-400 italic mb-5">{% editable "tin_home_hero_empty_subtitle" %}{% if site.data.snippets.tin_home_hero_empty_subtitle.body %}{{ site.data.snippets.tin_home_hero_empty_subtitle.body }}{% else %}Coal Vaults, Canal Basin - events coming soon.{% endif %}{% endeditable %}</p>
-        <a href="/events/" class="inline-block bg-white text-black text-sm font-bold px-6 py-2.5 rounded hover:bg-zinc-200 transition-colors">See all events</a>
+        <a href="/events/" class="inline-block bg-white text-black text-sm font-bold px-6 py-2.5 rounded hover:bg-zinc-200 transition-colors">{% editable "tin_home_hero_empty_cta" %}{{ site.data.snippets.tin_home_hero_empty_cta.body | default: "See all events" }}{% endeditable %}</a>
       </div>
     </div>
   {% endif %}
@@ -86,10 +86,10 @@ title: The Tin Music and Arts - Coventry
 
     <div class="flex items-end justify-between mb-8">
       <div>
-        <p class="text-xs tracking-widest uppercase text-tin-red mb-1">Live &amp; in person</p>
-        <h2 class="text-3xl font-black tracking-tight">What's On</h2>
+        <p class="text-xs tracking-widest uppercase text-tin-red mb-1">{% editable "tin_home_whatson_kicker" %}{{ site.data.snippets.tin_home_whatson_kicker.body | default: "Live &amp; in person" }}{% endeditable %}</p>
+        <h2 class="text-3xl font-black tracking-tight">{% editable "tin_home_whatson_heading" %}{{ site.data.snippets.tin_home_whatson_heading.body | default: "What's On" }}{% endeditable %}</h2>
       </div>
-      <a href="/events/" class="hidden sm:inline-block text-sm font-semibold text-zinc-400 hover:text-white transition-colors">All events</a>
+      <a href="/events/" class="hidden sm:inline-block text-sm font-semibold text-zinc-400 hover:text-white transition-colors">{% editable "tin_home_whatson_all_events" %}{{ site.data.snippets.tin_home_whatson_all_events.body | default: "All events" }}{% endeditable %}</a>
     </div>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-zinc-800">
@@ -125,15 +125,15 @@ title: The Tin Music and Arts - Coventry
 
       <a href="/events/" class="group bg-tin-red hover:bg-[#c0474d] transition-colors flex flex-col items-center justify-center p-8 text-center min-h-[220px]">
         <svg class="w-8 h-8 mb-4 opacity-80 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
-        <p class="text-lg font-black tracking-tight">See what's on</p>
-        <p class="text-sm mt-2 opacity-80">Full listings &amp; tickets</p>
-        <span class="mt-6 text-xs font-bold tracking-widest uppercase border border-white/60 px-3 py-1.5 rounded group-hover:border-white transition-colors">View all events</span>
+        <p class="text-lg font-black tracking-tight">{% editable "tin_home_whatson_cta_title" %}{{ site.data.snippets.tin_home_whatson_cta_title.body | default: "See what's on" }}{% endeditable %}</p>
+        <p class="text-sm mt-2 opacity-80">{% editable "tin_home_whatson_cta_subtitle" %}{{ site.data.snippets.tin_home_whatson_cta_subtitle.body | default: "Full listings &amp; tickets" }}{% endeditable %}</p>
+        <span class="mt-6 text-xs font-bold tracking-widest uppercase border border-white/60 px-3 py-1.5 rounded group-hover:border-white transition-colors">{% editable "tin_home_whatson_cta_button" %}{{ site.data.snippets.tin_home_whatson_cta_button.body | default: "View all events" }}{% endeditable %}</span>
       </a>
 
     </div>
 
     <div class="mt-6 text-center sm:hidden">
-      <a href="/events/" class="text-sm font-semibold text-zinc-400 hover:text-white">All events</a>
+      <a href="/events/" class="text-sm font-semibold text-zinc-400 hover:text-white">{% editable "tin_home_whatson_all_events" %}{{ site.data.snippets.tin_home_whatson_all_events.body | default: "All events" }}{% endeditable %}</a>
     </div>
 
   </div>
@@ -147,7 +147,7 @@ title: The Tin Music and Arts - Coventry
 <section id="recent-news" class="py-14 px-4 sm:px-6 bg-white text-black border-t border-zinc-200">
   <div class="max-w-screen-xl mx-auto">
 
-    <h2 class="text-2xl font-black tracking-tight mb-8">Recent News</h2>
+    <h2 class="text-2xl font-black tracking-tight mb-8">{% editable "tin_home_news_heading" %}{{ site.data.snippets.tin_home_news_heading.body | default: "Recent News" }}{% endeditable %}</h2>
 
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
       {% for item in site.data.news_items limit: 3 %}
@@ -180,7 +180,7 @@ title: The Tin Music and Arts - Coventry
     <div class="flex justify-end">
       <a href="/news/"
          class="inline-block border-2 border-black text-black text-sm font-black px-6 py-3 hover:bg-black hover:text-white transition-colors">
-        See all news and blogs
+        {% editable "tin_home_news_all_button" %}{{ site.data.snippets.tin_home_news_all_button.body | default: "See all news and blogs" }}{% endeditable %}
       </a>
     </div>
 
@@ -206,10 +206,10 @@ title: The Tin Music and Arts - Coventry
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
         </div>
         <div>
-          <h3 class="text-lg font-black mb-2">Find us</h3>
+          <h3 class="text-lg font-black mb-2">{% editable "tin_home_findus_heading" %}{{ site.data.snippets.tin_home_findus_heading.body | default: "Find us" }}{% endeditable %}</h3>
           <p class="text-sm text-zinc-400 leading-relaxed">{{ site.data.settings.address | newline_to_br }}</p>
         </div>
-        <span class="mt-auto text-xs font-bold text-tin-red group-hover:underline">How to find us</span>
+        <span class="mt-auto text-xs font-bold text-tin-red group-hover:underline">{% editable "tin_home_findus_link" %}{{ site.data.snippets.tin_home_findus_link.body | default: "How to find us" }}{% endeditable %}</span>
       </a>
 
       {% assign support_img = site.data.snippets.tin_home_support_image.body %}
@@ -219,10 +219,10 @@ title: The Tin Music and Arts - Coventry
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
         </div>
         <div>
-          <h3 class="text-lg font-black mb-2">Support Us</h3>
+          <h3 class="text-lg font-black mb-2">{% editable "tin_home_support_heading" %}{{ site.data.snippets.tin_home_support_heading.body | default: "Support Us" }}{% endeditable %}</h3>
           <p class="text-sm text-white/80 leading-relaxed">{% editable "tin_home_support_blurb" %}{% if site.data.snippets.tin_home_support_blurb.body %}{{ site.data.snippets.tin_home_support_blurb.body }}{% else %}We're a registered charity. Every donation helps us fund free and affordable events, our projects, and the next generation of Coventry artists.{% endif %}{% endeditable %}</p>
         </div>
-        <span class="mt-auto text-xs font-bold text-white group-hover:underline">Donate &amp; support us</span>
+        <span class="mt-auto text-xs font-bold text-white group-hover:underline">{% editable "tin_home_support_link" %}{{ site.data.snippets.tin_home_support_link.body | default: "Donate &amp; support us" }}{% endeditable %}</span>
       </a>
 
       {% assign accessibility_img = site.data.snippets.tin_home_accessibility_image.body %}
@@ -232,11 +232,11 @@ title: The Tin Music and Arts - Coventry
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
         </div>
         <div>
-          <h3 class="text-lg font-black mb-2">Accessibility</h3>
+          <h3 class="text-lg font-black mb-2">{% editable "tin_home_accessibility_heading" %}{{ site.data.snippets.tin_home_accessibility_heading.body | default: "Accessibility" }}{% endeditable %}</h3>
           {% assign at = site.data.settings.accessibility %}
           <p class="text-sm text-zinc-400 leading-relaxed">{% if at.notes %}{{ at.notes }}{% else %}The Coal Vaults is step-free accessible. Hearing loops available. Large print on request. Contact us with any access requirements ahead of your visit.{% endif %}</p>
         </div>
-        <span class="mt-auto text-xs font-bold text-tin-teal group-hover:underline">Full accessibility info</span>
+        <span class="mt-auto text-xs font-bold text-tin-teal group-hover:underline">{% editable "tin_home_accessibility_link" %}{{ site.data.snippets.tin_home_accessibility_link.body | default: "Full accessibility info" }}{% endeditable %}</span>
       </a>
 
     </div>
@@ -251,19 +251,19 @@ title: The Tin Music and Arts - Coventry
 <section id="use-our-space" class="py-14 px-4 sm:px-6 bg-zinc-950 border-t border-zinc-900">
   <div class="max-w-screen-xl mx-auto flex flex-col md:flex-row gap-10 items-center">
     <div class="flex-1">
-      <p class="text-xs tracking-widest uppercase text-tin-teal mb-2">For artists &amp; organisations</p>
-      <h2 class="text-3xl font-black tracking-tight mb-4">Use our Space</h2>
+      <p class="text-xs tracking-widest uppercase text-tin-teal mb-2">{% editable "tin_home_space_kicker" %}{{ site.data.snippets.tin_home_space_kicker.body | default: "For artists &amp; organisations" }}{% endeditable %}</p>
+      <h2 class="text-3xl font-black tracking-tight mb-4">{% editable "tin_home_space_heading" %}{{ site.data.snippets.tin_home_space_heading.body | default: "Use our Space" }}{% endeditable %}</h2>
       {% if hire_page %}
       <div class="text-sm text-zinc-400 leading-relaxed max-w-lg">{{ hire_page.content | strip_html | truncate: 300 }}</div>
       {% else %}
-      <p class="text-sm text-zinc-400 leading-relaxed max-w-lg">The Coal Vaults is home to two rehearsal rooms, a fully-equipped performance space, and a bar. Available for hire to bands, artists, community groups, and private events. Affordable rates - because we're a charity, not a property developer.</p>
+      <p class="text-sm text-zinc-400 leading-relaxed max-w-lg">{% editable "tin_home_space_blurb" %}{{ site.data.snippets.tin_home_space_blurb.body | default: "The Coal Vaults is home to two rehearsal rooms, a fully-equipped performance space, and a bar. Available for hire to bands, artists, community groups, and private events. Affordable rates - because we're a charity, not a property developer." }}{% endeditable %}</p>
       {% endif %}
       <div class="flex flex-wrap gap-3 mt-6">
-        <a href="/venue-hire/" class="text-sm font-bold text-white border border-zinc-600 px-5 py-2.5 rounded hover:border-white transition-colors">Venue hire</a>
-        <a href="/rehearsal-rooms/" class="text-sm font-bold text-white border border-zinc-600 px-5 py-2.5 rounded hover:border-white transition-colors">Rehearsal rooms</a>
-        <a href="/community-space/" class="text-sm font-bold text-white border border-zinc-600 px-5 py-2.5 rounded hover:border-white transition-colors">Community space</a>
+        <a href="/venue-hire/" class="text-sm font-bold text-white border border-zinc-600 px-5 py-2.5 rounded hover:border-white transition-colors">{% editable "tin_home_space_btn_venue" %}{{ site.data.snippets.tin_home_space_btn_venue.body | default: "Venue hire" }}{% endeditable %}</a>
+        <a href="/rehearsal-rooms/" class="text-sm font-bold text-white border border-zinc-600 px-5 py-2.5 rounded hover:border-white transition-colors">{% editable "tin_home_space_btn_rehearsal" %}{{ site.data.snippets.tin_home_space_btn_rehearsal.body | default: "Rehearsal rooms" }}{% endeditable %}</a>
+        <a href="/community-space/" class="text-sm font-bold text-white border border-zinc-600 px-5 py-2.5 rounded hover:border-white transition-colors">{% editable "tin_home_space_btn_community" %}{{ site.data.snippets.tin_home_space_btn_community.body | default: "Community space" }}{% endeditable %}</a>
         {% if site.data.settings.email %}
-        <a href="mailto:{{ site.data.settings.email }}" class="text-sm font-bold text-white border border-zinc-600 px-5 py-2.5 rounded hover:border-white transition-colors">Get in touch</a>
+        <a href="mailto:{{ site.data.settings.email }}" class="text-sm font-bold text-white border border-zinc-600 px-5 py-2.5 rounded hover:border-white transition-colors">{% editable "tin_home_space_btn_contact" %}{{ site.data.snippets.tin_home_space_btn_contact.body | default: "Get in touch" }}{% endeditable %}</a>
         {% endif %}
       </div>
     </div>

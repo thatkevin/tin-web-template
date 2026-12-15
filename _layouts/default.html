@@ -119,8 +119,8 @@
       <span class="tin-logo-tin text-white">Tin</span>
     </a>
 
-    <!-- Desktop nav -->
-    <nav class="hidden lg:flex items-center flex-1 ml-8" aria-label="Main navigation" id="desktop-nav">
+    <!-- Desktop nav — editable via the Navigation admin (#892), not in place -->
+    {% editable_admin "Navigation", "/admin/navigation" %}<nav class="hidden lg:flex items-center flex-1 ml-8" aria-label="Main navigation" id="desktop-nav">
       {% for item in site.data.settings.navigation.primary %}
         {% if item.path contains "#megamenu-" %}
           {% assign megaid = item.path | remove: "#megamenu-" %}
@@ -133,7 +133,7 @@
           <a href="{{ item.path }}" class="px-4 py-2 text-sm font-semibold text-zinc-300 hover:text-white transition-colors whitespace-nowrap">{{ item.label }}</a>
         {% endif %}
       {% endfor %}
-    </nav>
+    </nav>{% endeditable_admin %}
 
     <!-- Desktop CTA -->
     <div class="hidden lg:flex items-center gap-1 ml-auto flex-shrink-0">

@@ -22,6 +22,94 @@ content:
   label: Homepage “Support Us” blurb
   type: richtext
   scope: snippet
+- key: tin_home_hero_empty_cta
+  label: Homepage hero button (when no events)
+  type: text
+  scope: snippet
+- key: tin_home_whatson_kicker
+  label: 'Homepage “What’s On”: kicker'
+  type: text
+  scope: snippet
+- key: tin_home_whatson_heading
+  label: 'Homepage “What’s On”: heading'
+  type: text
+  scope: snippet
+- key: tin_home_whatson_all_events
+  label: 'Homepage “What’s On”: all-events link'
+  type: text
+  scope: snippet
+- key: tin_home_whatson_cta_title
+  label: 'Homepage “What’s On”: CTA card title'
+  type: text
+  scope: snippet
+- key: tin_home_whatson_cta_subtitle
+  label: 'Homepage “What’s On”: CTA card subtitle'
+  type: text
+  scope: snippet
+- key: tin_home_whatson_cta_button
+  label: 'Homepage “What’s On”: CTA card button'
+  type: text
+  scope: snippet
+- key: tin_home_news_heading
+  label: 'Homepage “Recent News”: heading'
+  type: text
+  scope: snippet
+- key: tin_home_news_all_button
+  label: 'Homepage “Recent News”: all-news button'
+  type: text
+  scope: snippet
+- key: tin_home_findus_heading
+  label: 'Homepage “Find us” panel: heading'
+  type: text
+  scope: snippet
+- key: tin_home_findus_link
+  label: 'Homepage “Find us” panel: link'
+  type: text
+  scope: snippet
+- key: tin_home_support_heading
+  label: 'Homepage “Support Us” panel: heading'
+  type: text
+  scope: snippet
+- key: tin_home_support_link
+  label: 'Homepage “Support Us” panel: link'
+  type: text
+  scope: snippet
+- key: tin_home_accessibility_heading
+  label: 'Homepage “Accessibility” panel: heading'
+  type: text
+  scope: snippet
+- key: tin_home_accessibility_link
+  label: 'Homepage “Accessibility” panel: link'
+  type: text
+  scope: snippet
+- key: tin_home_space_kicker
+  label: 'Homepage “Use our Space”: kicker'
+  type: text
+  scope: snippet
+- key: tin_home_space_heading
+  label: 'Homepage “Use our Space”: heading'
+  type: text
+  scope: snippet
+- key: tin_home_space_blurb
+  label: 'Homepage “Use our Space”: blurb'
+  type: richtext
+  scope: snippet
+- key: tin_home_space_btn_venue
+  label: 'Homepage “Use our Space”: venue-hire button'
+  type: text
+  scope: snippet
+- key: tin_home_space_btn_rehearsal
+  label: 'Homepage “Use our Space”: rehearsal button'
+  type: text
+  scope: snippet
+- key: tin_home_space_btn_community
+  label: 'Homepage “Use our Space”: community button'
+  type: text
+  scope: snippet
+- key: tin_home_space_btn_contact
+  label: 'Homepage “Use our Space”: contact button'
+  type: text
+  scope: snippet
 - key: tin_about_who_we_are
   label: 'About: who we are'
   type: richtext
