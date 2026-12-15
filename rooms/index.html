@@ -30,9 +30,9 @@ permalink: /rooms/
 <div class="tin-rooms max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
 
   <div class="mb-10">
-    <p class="text-xs tracking-widest uppercase text-tin-yellow mb-1">Hire a space</p>
-    <h1 class="text-4xl font-black tracking-tight">Room hire</h1>
-    <p class="text-zinc-400 mt-3 max-w-2xl">Choose a room, pick a date and time, add any gear you need, and book.</p>
+    <p class="text-xs tracking-widest uppercase text-tin-yellow mb-1">{% editable "tin_rooms_kicker" %}{{ site.data.snippets.tin_rooms_kicker.body | default: "Hire a space" }}{% endeditable %}</p>
+    <h1 class="text-4xl font-black tracking-tight">{% editable "tin_rooms_heading" %}{{ site.data.snippets.tin_rooms_heading.body | default: "Room hire" }}{% endeditable %}</h1>
+    <p class="text-zinc-400 mt-3 max-w-2xl">{% editable "tin_rooms_intro" %}{{ site.data.snippets.tin_rooms_intro.body | default: "Choose a room, pick a date and time, add any gear you need, and book." }}{% endeditable %}</p>
   </div>
 
   {% if site.data.rooms.size > 0 %}
@@ -224,7 +224,7 @@ permalink: /rooms/
   {% endfor %}
   {% else %}
   <div class="bg-zinc-900 rounded-xl p-16 text-center">
-    <p class="text-zinc-400">No rooms are available to hire online right now. <a href="/contact/" class="text-tin-yellow hover:underline">Get in touch</a> and we'll help.</p>
+    <p class="text-zinc-400">{% editable "tin_rooms_empty_body" %}{{ site.data.snippets.tin_rooms_empty_body.body | default: "No rooms are available to hire online right now." }}{% endeditable %} <a href="/contact/" class="text-tin-yellow hover:underline">{% editable "tin_rooms_empty_link" %}{{ site.data.snippets.tin_rooms_empty_link.body | default: "Get in touch" }}{% endeditable %}</a> {% editable "tin_rooms_empty_tail" %}{{ site.data.snippets.tin_rooms_empty_tail.body | default: "and we'll help." }}{% endeditable %}</p>
   </div>
   {% endif %}
 

@@ -602,3 +602,311 @@ content:
   label: 'News: empty state message'
   type: text
   scope: snippet
+- key: tin_events_kicker
+  label: 'Events: kicker'
+  type: text
+  scope: snippet
+- key: tin_events_heading
+  label: 'Events: page heading'
+  type: text
+  scope: snippet
+- key: tin_events_filter_all
+  label: 'Events: all filter label'
+  type: text
+  scope: snippet
+- key: tin_events_empty
+  label: 'Events: no match message'
+  type: text
+  scope: snippet
+- key: tin_events_empty_reset
+  label: 'Events: clear filters button'
+  type: text
+  scope: snippet
+- key: tin_events_noupcoming
+  label: 'Events: no upcoming message'
+  type: text
+  scope: snippet
+- key: tin_events_checkback
+  label: 'Events: check back text'
+  type: text
+  scope: snippet
+- key: tin_events_checkback_link
+  label: 'Events: check back link label'
+  type: text
+  scope: snippet
+- key: tin_events_promoters_kicker
+  label: 'Events: promoters kicker'
+  type: text
+  scope: snippet
+- key: tin_events_promoters_heading
+  label: 'Events: promoters heading'
+  type: text
+  scope: snippet
+- key: tin_events_promoters_body
+  label: 'Events: promoters body'
+  type: richtext
+  scope: snippet
+- key: tin_events_promoters_cta
+  label: 'Events: promoters button'
+  type: text
+  scope: snippet
+- key: tin_events_support_heading
+  label: 'Events: support heading'
+  type: text
+  scope: snippet
+- key: tin_events_support_body
+  label: 'Events: support body'
+  type: richtext
+  scope: snippet
+- key: tin_events_support_cta
+  label: 'Events: support button'
+  type: text
+  scope: snippet
+- key: tin_events_browse_past
+  label: 'Events: browse past button'
+  type: text
+  scope: snippet
+- key: tin_eventspast_back
+  label: 'Past events: back link'
+  type: text
+  scope: snippet
+- key: tin_eventspast_kicker
+  label: 'Past events: kicker'
+  type: text
+  scope: snippet
+- key: tin_eventspast_heading
+  label: 'Past events: page heading'
+  type: text
+  scope: snippet
+- key: tin_eventspast_empty
+  label: 'Past events: empty message'
+  type: text
+  scope: snippet
+- key: tin_eventspast_empty_lead
+  label: 'Past events: empty lead text'
+  type: text
+  scope: snippet
+- key: tin_eventspast_empty_link
+  label: 'Past events: empty link label'
+  type: text
+  scope: snippet
+- key: tin_404_heading
+  label: '404: heading'
+  type: text
+  scope: snippet
+- key: tin_404_body
+  label: '404: body'
+  type: text
+  scope: snippet
+- key: tin_404_home
+  label: '404: home button'
+  type: text
+  scope: snippet
+- key: tin_404_whatson
+  label: '404: whats-on button'
+  type: text
+  scope: snippet
+- key: tin_privacy_kicker
+  label: 'Privacy: kicker'
+  type: text
+  scope: snippet
+- key: tin_privacy_heading
+  label: 'Privacy: page heading'
+  type: text
+  scope: snippet
+- key: tin_rooms_kicker
+  label: 'Rooms: kicker'
+  type: text
+  scope: snippet
+- key: tin_rooms_heading
+  label: 'Rooms: page heading'
+  type: text
+  scope: snippet
+- key: tin_rooms_intro
+  label: 'Rooms: intro'
+  type: richtext
+  scope: snippet
+- key: tin_rooms_empty_body
+  label: 'Rooms: empty message'
+  type: richtext
+  scope: snippet
+- key: tin_rooms_empty_link
+  label: 'Rooms: empty link label'
+  type: text
+  scope: snippet
+- key: tin_rooms_empty_tail
+  label: 'Rooms: empty tail text'
+  type: text
+  scope: snippet
+- key: boudica_kicker
+  label: 'Boudica: kicker'
+  type: text
+  scope: snippet
+- key: boudica_hero_heading
+  label: 'Boudica: hero heading'
+  type: text
+  scope: snippet
+- key: boudica_cta_programme
+  label: 'Boudica: programme button'
+  type: text
+  scope: snippet
+- key: boudica_cta_support
+  label: 'Boudica: support button'
+  type: text
+  scope: snippet
+- key: boudica_festival_kicker
+  label: 'Boudica: festival kicker'
+  type: text
+  scope: snippet
+- key: boudica_programme_heading
+  label: 'Boudica: programme heading'
+  type: text
+  scope: snippet
+- key: boudica_programme_events_empty
+  label: 'Boudica: programme events empty'
+  type: richtext
+  scope: snippet
+- key: boudica_programme_empty
+  label: 'Boudica: programme empty'
+  type: richtext
+  scope: snippet
+- key: boudica_support_kicker
+  label: 'Boudica: support kicker'
+  type: text
+  scope: snippet
+- key: boudica_donate_label
+  label: 'Boudica: donate button'
+  type: text
+  scope: snippet
+- key: boudica_loop_label
+  label: 'Boudica: newsletter button'
+  type: text
+  scope: snippet
+- key: delia_kicker
+  label: 'Deliaphonic: kicker'
+  type: text
+  scope: snippet
+- key: delia_cta_programme
+  label: 'Deliaphonic: programme button'
+  type: text
+  scope: snippet
+- key: delia_cta_support
+  label: 'Deliaphonic: support button'
+  type: text
+  scope: snippet
+- key: delia_story_kicker
+  label: 'Deliaphonic: story kicker'
+  type: text
+  scope: snippet
+- key: delia_programme_heading
+  label: 'Deliaphonic: programme heading'
+  type: text
+  scope: snippet
+- key: delia_programme_events_empty
+  label: 'Deliaphonic: programme events empty'
+  type: richtext
+  scope: snippet
+- key: delia_programme_empty
+  label: 'Deliaphonic: programme empty'
+  type: richtext
+  scope: snippet
+- key: delia_support_kicker
+  label: 'Deliaphonic: support kicker'
+  type: text
+  scope: snippet
+- key: delia_donate_label
+  label: 'Deliaphonic: donate button'
+  type: text
+  scope: snippet
+- key: delia_loop_label
+  label: 'Deliaphonic: newsletter button'
+  type: text
+  scope: snippet
+- key: los_kicker
+  label: 'Live on Stage: kicker'
+  type: text
+  scope: snippet
+- key: los_hero_heading
+  label: 'Live on Stage: hero heading'
+  type: text
+  scope: snippet
+- key: los_cta_sessions
+  label: 'Live on Stage: sessions button'
+  type: text
+  scope: snippet
+- key: los_cta_support
+  label: 'Live on Stage: support button'
+  type: text
+  scope: snippet
+- key: los_about_kicker
+  label: 'Live on Stage: about kicker'
+  type: text
+  scope: snippet
+- key: los_about_heading
+  label: 'Live on Stage: about heading'
+  type: text
+  scope: snippet
+- key: los_about_p1
+  label: 'Live on Stage: about paragraph 1'
+  type: richtext
+  scope: snippet
+- key: los_about_p2
+  label: 'Live on Stage: about paragraph 2'
+  type: richtext
+  scope: snippet
+- key: los_about_p3
+  label: 'Live on Stage: about paragraph 3'
+  type: richtext
+  scope: snippet
+- key: los_whoitsfor_heading
+  label: 'Live on Stage: who it is for heading'
+  type: text
+  scope: snippet
+- key: los_practicalities_heading
+  label: 'Live on Stage: practicalities heading'
+  type: text
+  scope: snippet
+- key: los_sessions_kicker
+  label: 'Live on Stage: sessions kicker'
+  type: text
+  scope: snippet
+- key: los_sessions_heading
+  label: 'Live on Stage: sessions heading'
+  type: text
+  scope: snippet
+- key: los_sessions_empty
+  label: 'Live on Stage: sessions empty'
+  type: richtext
+  scope: snippet
+- key: los_sessions_info_empty
+  label: 'Live on Stage: sessions info empty'
+  type: richtext
+  scope: snippet
+- key: los_join_heading
+  label: 'Live on Stage: join heading'
+  type: text
+  scope: snippet
+- key: los_join_body
+  label: 'Live on Stage: join body'
+  type: richtext
+  scope: snippet
+- key: los_support_kicker
+  label: 'Live on Stage: support kicker'
+  type: text
+  scope: snippet
+- key: los_support_heading
+  label: 'Live on Stage: support heading'
+  type: text
+  scope: snippet
+- key: los_support_body
+  label: 'Live on Stage: support body'
+  type: richtext
+  scope: snippet
+- key: los_donate_label
+  label: 'Live on Stage: donate button'
+  type: text
+  scope: snippet
+- key: los_loop_label
+  label: 'Live on Stage: newsletter button'
+  type: text
+  scope: snippet

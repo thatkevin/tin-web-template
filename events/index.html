@@ -8,8 +8,8 @@ title: What's On
   {% comment %} Title and search share one row on sm+ so the search takes no extra vertical space; stacks on mobile. {% endcomment %}
   <div class="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
     <div>
-      <p class="text-xs tracking-widest uppercase text-tin-red mb-1">Live &amp; in person</p>
-      <h1 class="text-4xl font-black tracking-tight">What's On</h1>
+      <p class="text-xs tracking-widest uppercase text-tin-red mb-1">{% editable "tin_events_kicker" %}{{ site.data.snippets.tin_events_kicker.body | default: "Live &amp; in person" }}{% endeditable %}</p>
+      <h1 class="text-4xl font-black tracking-tight">{% editable "tin_events_heading" %}{{ site.data.snippets.tin_events_heading.body | default: "What's On" }}{% endeditable %}</h1>
     </div>
     {% if site.data.upcoming_events.size > 0 %}
     <label class="relative block w-full sm:w-80 sm:shrink-0">
@@ -32,7 +32,7 @@ title: What's On
   {% if cats_in_use > 0 %}
   <div id="events-filter" class="mb-8">
     <div class="flex flex-wrap gap-2" role="group" aria-label="Filter by category">
-      <button type="button" class="cat-chip is-active text-xs font-bold px-3 py-1.5 rounded-full border border-tin-red bg-tin-red text-white transition-colors" data-category="">All</button>
+      <button type="button" class="cat-chip is-active text-xs font-bold px-3 py-1.5 rounded-full border border-tin-red bg-tin-red text-white transition-colors" data-category="">{% editable "tin_events_filter_all" %}{{ site.data.snippets.tin_events_filter_all.body | default: "All" }}{% endeditable %}</button>
       {% for key in cat_keys %}
       {% assign _m = site.data.upcoming_events | where: "category", key %}
       {% if _m.size > 0 %}
@@ -89,35 +89,35 @@ title: What's On
     </a>
     {% endfor %}
   </div>
-  <p id="events-empty" class="hidden text-sm text-zinc-500 mb-16">No events match your search. <button type="button" id="events-reset" class="text-tin-yellow hover:underline font-semibold">Clear filters</button></p>
+  <p id="events-empty" class="hidden text-sm text-zinc-500 mb-16">{% editable "tin_events_empty" %}{{ site.data.snippets.tin_events_empty.body | default: "No events match your search." }}{% endeditable %} <button type="button" id="events-reset" class="text-tin-yellow hover:underline font-semibold">{% editable "tin_events_empty_reset" %}{{ site.data.snippets.tin_events_empty_reset.body | default: "Clear filters" }}{% endeditable %}</button></p>
 
   {% else %}
   <div class="bg-zinc-900 rounded-xl p-16 text-center">
-    <p class="text-zinc-500 text-sm mb-2">No upcoming events at the moment.</p>
-    <p class="text-xs text-zinc-600">Check back soon or <a href="/#newsletter" class="text-tin-yellow hover:underline">sign up for updates</a>.</p>
+    <p class="text-zinc-500 text-sm mb-2">{% editable "tin_events_noupcoming" %}{{ site.data.snippets.tin_events_noupcoming.body | default: "No upcoming events at the moment." }}{% endeditable %}</p>
+    <p class="text-xs text-zinc-600">{% editable "tin_events_checkback" %}{{ site.data.snippets.tin_events_checkback.body | default: "Check back soon or" }}{% endeditable %} <a href="/#newsletter" class="text-tin-yellow hover:underline">{% editable "tin_events_checkback_link" %}{{ site.data.snippets.tin_events_checkback_link.body | default: "sign up for updates" }}{% endeditable %}</a>.</p>
   </div>
   {% endif %}
 
   {% comment %} #607: CTA banners — turn browsers into promoters / supporters {% endcomment %}
   <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-zinc-800 mb-12">
     <a href="/venue-hire" class="group bg-zinc-950 hover:bg-zinc-900 transition-colors p-8 flex flex-col gap-2">
-      <p class="text-xs tracking-widest uppercase text-tin-yellow">Promoters &amp; artists</p>
-      <h2 class="text-2xl font-black tracking-tight">Put on your own event</h2>
-      <p class="text-sm text-zinc-400 leading-relaxed">Hire our stage, rehearsal rooms or community space and bring your idea to life.</p>
-      <span class="mt-2 text-xs font-bold text-tin-yellow group-hover:underline">Hire the space →</span>
+      <p class="text-xs tracking-widest uppercase text-tin-yellow">{% editable "tin_events_promoters_kicker" %}{{ site.data.snippets.tin_events_promoters_kicker.body | default: "Promoters &amp; artists" }}{% endeditable %}</p>
+      <h2 class="text-2xl font-black tracking-tight">{% editable "tin_events_promoters_heading" %}{{ site.data.snippets.tin_events_promoters_heading.body | default: "Put on your own event" }}{% endeditable %}</h2>
+      <p class="text-sm text-zinc-400 leading-relaxed">{% editable "tin_events_promoters_body" %}{{ site.data.snippets.tin_events_promoters_body.body | default: "Hire our stage, rehearsal rooms or community space and bring your idea to life." }}{% endeditable %}</p>
+      <span class="mt-2 text-xs font-bold text-tin-yellow group-hover:underline">{% editable "tin_events_promoters_cta" %}{{ site.data.snippets.tin_events_promoters_cta.body | default: "Hire the space →" }}{% endeditable %}</span>
     </a>
     <a href="/support/" class="group bg-tin-red hover:bg-[#c0474d] transition-colors p-8 flex flex-col gap-2">
       <p class="text-xs tracking-widest uppercase text-white/80">Registered Charity No. {{ site.data.settings.charity_number | default: "1152636" }}</p>
-      <h2 class="text-2xl font-black tracking-tight text-white">Support The Tin</h2>
-      <p class="text-sm text-white/90 leading-relaxed">Every ticket and donation keeps live music and creative projects alive in Coventry.</p>
-      <span class="mt-2 text-xs font-bold text-white group-hover:underline">Donate &amp; support us →</span>
+      <h2 class="text-2xl font-black tracking-tight text-white">{% editable "tin_events_support_heading" %}{{ site.data.snippets.tin_events_support_heading.body | default: "Support The Tin" }}{% endeditable %}</h2>
+      <p class="text-sm text-white/90 leading-relaxed">{% editable "tin_events_support_body" %}{{ site.data.snippets.tin_events_support_body.body | default: "Every ticket and donation keeps live music and creative projects alive in Coventry." }}{% endeditable %}</p>
+      <span class="mt-2 text-xs font-bold text-white group-hover:underline">{% editable "tin_events_support_cta" %}{{ site.data.snippets.tin_events_support_cta.body | default: "Donate &amp; support us →" }}{% endeditable %}</span>
     </a>
   </div>
 
   {% if site.data.previous_events.size > 0 %}
   <div class="border-t border-zinc-800 pt-8 text-center">
     <a href="/events/past/" class="inline-flex items-center gap-2 text-sm font-bold text-zinc-400 hover:text-white transition-colors">
-      Browse past events
+      {% editable "tin_events_browse_past" %}{{ site.data.snippets.tin_events_browse_past.body | default: "Browse past events" }}{% endeditable %}
       <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
     </a>
   </div>

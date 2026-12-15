@@ -4,8 +4,8 @@ title: Privacy Policy
 permalink: /privacy/
 ---
 <div class="max-w-screen-md mx-auto px-4 sm:px-6 py-14">
-  <p class="text-xs tracking-widest uppercase text-tin-red mb-2">Legal</p>
-  <h1 class="text-4xl font-black tracking-tight mb-8">Privacy Policy</h1>
+  <p class="text-xs tracking-widest uppercase text-tin-red mb-2">{% editable "tin_privacy_kicker" %}{{ site.data.snippets.tin_privacy_kicker.body | default: "Legal" }}{% endeditable %}</p>
+  <h1 class="text-4xl font-black tracking-tight mb-8">{% editable "tin_privacy_heading" %}{{ site.data.snippets.tin_privacy_heading.body | default: "Privacy Policy" }}{% endeditable %}</h1>
 
   {% assign page_record = site.pages | where: "slug", "privacy" | first %}
   {% if page_record %}
