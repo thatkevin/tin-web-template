@@ -243,8 +243,8 @@ permalink: /rooms/
       ? 'bg-emerald-900/40 border border-emerald-700 text-emerald-300'
       : 'bg-zinc-900 border border-zinc-700 text-zinc-300');
     el.textContent = (m === 'confirmed')
-      ? "Thanks — we're processing your payment. Once it clears we'll confirm your booking and email you the details."
-      : 'Payment cancelled — nothing was charged. Your slot may be held for a short while; if you still want it, try again shortly or get in touch.';
+      ? "Thanks. We're processing your payment. Once it clears we'll confirm your booking and email you the details."
+      : 'Payment cancelled. Nothing was charged. Your slot may be held for a short while; if you still want it, try again shortly or get in touch.';
     box.insertBefore(el, box.firstChild);
   })();
 

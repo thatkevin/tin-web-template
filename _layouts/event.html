@@ -58,11 +58,11 @@ layout: default
         <h2 class="text-[10px] font-bold tracking-widest uppercase text-zinc-600 mb-4">{% if page.media_provider == 'soundcloud' %}Listen{% else %}Watch{% endif %}</h2>
         {% if page.media_provider == 'soundcloud' %}
         <iframe class="w-full border-0 rounded-lg" height="166" scrolling="no" allow="autoplay"
-                src="{{ page.media_embed_src }}" title="Listen — {{ page.title }}"></iframe>
+                src="{{ page.media_embed_src }}" title="Listen to {{ page.title }}"></iframe>
         {% else %}
         <div class="relative w-full overflow-hidden rounded-lg bg-zinc-900" style="aspect-ratio:16/9">
           <iframe class="absolute inset-0 w-full h-full border-0" src="{{ page.media_embed_src }}"
-                  title="Watch — {{ page.title }}"
+                  title="Watch {{ page.title }}"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>

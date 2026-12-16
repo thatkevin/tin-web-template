@@ -55,7 +55,7 @@ permalink: /artists/
   <p id="artists-empty" class="hidden text-sm text-zinc-500 mt-6">{% editable "tin_artists_no_match" %}{{ site.data.snippets.tin_artists_no_match.body | default: "No artists match your search." }}{% endeditable %} <button type="button" id="artists-reset" class="text-tin-yellow hover:underline font-semibold">{% editable "tin_artists_clear" %}{{ site.data.snippets.tin_artists_clear.body | default: "Clear" }}{% endeditable %}</button></p>
 
   {% else %}
-  <p class="text-zinc-500">{% editable "tin_artists_empty" %}{{ site.data.snippets.tin_artists_empty.body | default: "No artists listed yet — check back soon." }}{% endeditable %}</p>
+  <p class="text-zinc-500">{% editable "tin_artists_empty" %}{{ site.data.snippets.tin_artists_empty.body | default: "No artists listed yet. Check back soon." }}{% endeditable %}</p>
   {% endif %}
 </div>
 
