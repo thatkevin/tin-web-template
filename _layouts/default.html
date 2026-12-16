@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{% if page.title %}{{ page.title }}{% unless page.title contains site.data.settings.name %} — {{ site.data.settings.name }}{% endunless %}{% else %}{{ site.data.settings.name }}{% endif %}</title>
+  <title>{% if page.title %}{{ page.title }}{% unless page.title contains site.data.settings.name %} | {{ site.data.settings.name }}{% endunless %}{% else %}{{ site.data.settings.name }}{% endif %}</title>
 
   {% comment %} #834: one concise, plain-text description for meta + OG + Twitter — prefers page.meta_description (set per page type in LiquidRenderer), then a stripped page.description, then a site default. {% endcomment %}
-  {% capture meta_desc_src %}{% if page.meta_description %}{{ page.meta_description }}{% elsif page.description %}{{ page.description }}{% else %}{{ site.data.settings.name }} — live music and arts in Coventry.{% endif %}{% endcapture %}
+  {% capture meta_desc_src %}{% if page.meta_description %}{{ page.meta_description }}{% elsif page.description %}{{ page.description }}{% else %}{{ site.data.settings.name }}. Live music and arts in Coventry.{% endif %}{% endcapture %}
   {% assign meta_desc = meta_desc_src | strip_html | strip | truncate: 160 %}
   <meta name="description" content="{{ meta_desc }}" />
 
@@ -177,7 +177,7 @@
       </div>
       <div>
         <h3 class="text-[10px] font-bold tracking-widest uppercase text-tin-red mb-4">Our Venue</h3>
-        <p class="text-sm text-zinc-400 leading-relaxed mb-5">{% editable "tin_about_our_venue" %}{% if site.data.snippets.tin_about_our_venue %}{{ site.data.snippets.tin_about_our_venue.body }}{% else %}{{ site.data.settings.address }}. An intimate, atmospheric venue built for live music — small enough to feel every moment, big enough to make noise.{% endif %}{% endeditable %}</p>
+        <p class="text-sm text-zinc-400 leading-relaxed mb-5">{% editable "tin_about_our_venue" %}{% if site.data.snippets.tin_about_our_venue %}{{ site.data.snippets.tin_about_our_venue.body }}{% else %}{{ site.data.settings.address }}. An intimate, atmospheric venue built for live music. Small enough to feel every moment, big enough to make noise.{% endif %}{% endeditable %}</p>
         <a href="/#find-us" class="text-sm font-semibold text-white hover:text-tin-yellow transition-colors">Find us →</a>
       </div>
       <div>
