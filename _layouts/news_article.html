@@ -3,7 +3,7 @@ layout: default
 ---
 <article class="max-w-3xl mx-auto px-4 sm:px-6 py-14">
 
-  <header class="mb-10">
+  {% editable_record "news" page.id %}<header class="mb-10">
     {% if page.category %}
     <p class="text-xs tracking-widest uppercase text-tin-yellow mb-3">{{ page.category }}</p>
     {% endif %}
@@ -27,7 +27,7 @@ layout: default
               prose-a:text-tin-yellow prose-a:no-underline hover:prose-a:underline
               prose-img:rounded-lg prose-img:w-full">
     {{ content }}
-  </div>
+  </div>{% endeditable_record %}
 
   <div class="mt-12 pt-8 border-t border-zinc-800">
     <a href="/news/" class="text-sm font-semibold text-zinc-400 hover:text-white transition-colors">All news</a>
