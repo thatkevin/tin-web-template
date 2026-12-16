@@ -45,7 +45,7 @@ title: What's On
 
   <div id="events-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-zinc-800 mb-4">
     {% for event in site.data.upcoming_events %}
-    <a href="/events/{{ event.slug }}/"
+    {% editable_record "event" event.id %}<a href="/events/{{ event.slug }}/"
        class="event-card group bg-zinc-950 hover:bg-zinc-900 transition-colors flex flex-col"
        data-category="{{ event.category }}"
        data-search="{{ event.name | downcase }} {% for entry in event.lineup %}{{ entry.name | downcase }} {% endfor %}">
@@ -86,7 +86,7 @@ title: What's On
           {% endif %}
         </div>
       </div>
-    </a>
+    </a>{% endeditable_record %}
     {% endfor %}
   </div>
   <p id="events-empty" class="hidden text-sm text-zinc-500 mb-16">{% editable "tin_events_empty" %}{{ site.data.snippets.tin_events_empty.body | default: "No events match your search." }}{% endeditable %} <button type="button" id="events-reset" class="text-tin-yellow hover:underline font-semibold">{% editable "tin_events_empty_reset" %}{{ site.data.snippets.tin_events_empty_reset.body | default: "Clear filters" }}{% endeditable %}</button></p>

@@ -20,7 +20,7 @@ description: A look back at gigs, festivals and shows that have taken place at T
   {% if site.data.previous_events.size > 0 %}
   <div class="flex flex-col divide-y divide-zinc-900">
     {% for event in site.data.previous_events %}
-    <div class="py-4 flex items-center justify-between gap-4">
+    {% editable_record "event" event.id %}<div class="py-4 flex items-center justify-between gap-4">
       <div class="flex-1 min-w-0">
         <p class="text-sm font-bold text-zinc-300 truncate">{{ event.name }}</p>
         {% if event.lineup.size > 0 %}
@@ -30,7 +30,7 @@ description: A look back at gigs, festivals and shows that have taken place at T
         {% endif %}
       </div>
       <p class="text-xs text-zinc-600 flex-shrink-0">{{ event.start_date | date: "%-d %b %Y" }}</p>
-    </div>
+    </div>{% endeditable_record %}
     {% endfor %}
   </div>
   {% else %}
